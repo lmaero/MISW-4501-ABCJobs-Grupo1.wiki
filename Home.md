@@ -16,18 +16,18 @@
 ### Features
 
 #### Web
-* Registro de una persona
+* Registro de un aspirante
 * Registro de una empresa
-* Búsqueda de candidatos
+* Búsqueda de aspirantes
 * Creación de proyectos
-* Visualización de resultados del candidato
-* Selección de candidato
-* Evaluación de desempeño
+* Visualización de resultados del aspirante
+* Selección de aspirante
+* Evaluación de desempeño del aspirante
 * Consulta de información de entrevistas
 
 #### Móvil
-* Registro de una persona
-* Visualización de resultados del candidato
-* Selección de candidato
-* Evaluación de desempeño
+* Registro de un aspirante
+* Visualización de resultados del aspirante
+* Selección de aspirante
+* Evaluación de desempeño del aspirante
 * Consulta de información de entrevistas
