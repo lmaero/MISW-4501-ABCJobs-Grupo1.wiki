@@ -1,5 +1,12 @@
 # MISW-4501-ABCJobs-Grupo 1
 
+## Integrantes
+
+* Alonso Daniel Cantú Trejo `a.cantu@uniandes.edu.co`
+* Camilo Andres Gálvez Vidal `a.cantu@uniandes.edu.co`
+* Diego Fernando Eslava Lozano `d.eslava@uniandes.edu.co`
+* Luis Miguel Guzmán Pérez `lm.guzmanp1@uniandes.edu.co`
+
 ## Semana 1
 1. [Épicas y features asociados al proyecto (Jira Backlog)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
 2. [Acta de constitución (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12330354/Acta.de.constitucion.ABC.pdf)
