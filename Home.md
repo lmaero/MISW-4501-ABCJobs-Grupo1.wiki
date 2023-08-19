@@ -3,7 +3,7 @@
 ## Integrantes
 
 * Alonso Daniel Cantú Trejo `a.cantu@uniandes.edu.co`
-* Camilo Andres Gálvez Vidal `a.cantu@uniandes.edu.co`
+* Camilo Andres Gálvez Vidal `c.galvezv@uniandes.edu.co`
 * Diego Fernando Eslava Lozano `d.eslava@uniandes.edu.co`
 * Luis Miguel Guzmán Pérez `lm.guzmanp1@uniandes.edu.co`
 
