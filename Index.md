@@ -1,0 +1,61 @@
+# MISW-4501-ABCJobs-Grupo 1
+
+## Semana 1
+1. [Épicas y features asociados al proyecto]()
+2. [Acta de constitución]()
+3. [Board del proyecto]()
+4. [Showcase]()
+
+## Semana 2
+1. [Documento del alcance](link_to_scope_document)
+2. Hoja de trabajo e Historias
+   1. [Hoja de trabajo con objetivos, restricciones y requisitos de calidad]()
+   2. [Épicas e historias de usuario en la plataforma escogida (DevOps, Jira)]()
+3. [Documento de estrategia de pruebas]()
+4. [Visión de arquitectura]()
+5. [Board del proyecto]()
+6. [Showcase]()
+
+## Semana 3
+1. [Hoja de trabajo escenarios de calidad]()
+2. [Documento con historias de usuario (alto nivel funcional y detalladas arquitectura) en la plataforma seleccionada. Priorización.]()
+3. [Documento de estrategia de pruebas]()
+4. [Definición de frameworks y ambientes]()
+5. [Plan de trabajo y tablero]()
+6. [Showcase]()
+
+## Semana 4
+1. [Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y experimento]()
+2. [Refinamiento estrategia de pruebas]()
+3. [Plan de trabajo y tablero]()
+4. [Showcase]()
+
+## Semana 5
+1. [Documento de arquitectura refinado y detallado]()
+2. [Diseño final de los experimentos que permitan validar o refutar las hipótesis de diseño]()
+3. [Refinamiento estrategia de pruebas]()
+4. [Plan de trabajo y tablero]()
+5. [Showcase]()
+
+## Semana 6
+1. [Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR]()
+2. [Avances del prototipo versión web/móvil]()
+3. [Documento de arquitectura ajustado]()
+4. [Plan de trabajo y tablero]()
+5. [Video con evidencias]()
+
+## Semana 7
+1. [Versión final del prototipo]()
+2. [Resultados finales de experimentación]()
+3. [Documento de arquitectura ajustado]()
+4. [Versión inicial del plan de trabajo Proyecto Final 2]()
+5. [Plan de trabajo y tablero]()
+6. [Showcase]()
+
+## Semana 8
+1. [Documento final de arquitectura Proyecto I]()
+2. [Historias de usuario detalladas del Sprint 1 del Proyecto 2]()
+3. [Presentación del prototipo web/móvil final]()
+4. [Documento de lecciones aprendidas Proyecto I]()
+5. [Plan de trabajo y tablero cerrados]()
+6. [Showcase]()
