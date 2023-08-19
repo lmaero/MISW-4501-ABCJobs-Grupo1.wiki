@@ -1,10 +1,10 @@
 # MISW-4501-ABCJobs-Grupo 1
 
 ## Semana 1
-1. [Épicas y features asociados al proyecto](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
-2. [Acta de constitución](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12330354/Acta.de.constitucion.ABC.pdf)
-3. [Board del proyecto](https://github.com/users/lmaero/projects/6)
-4. [Showcase](https://uniandes.voicethread.com/myvoice/thread/23319215)
+1. [Épicas y features asociados al proyecto (Jira Backlog)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
+2. [Acta de constitución (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12330354/Acta.de.constitucion.ABC.pdf)
+3. [Board del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
+4. [Showcase (VoiceThread video)](https://uniandes.voicethread.com/myvoice/thread/23319215)
 
 ## Semana 2
 1. [Documento del alcance](link_to_scope_document)
