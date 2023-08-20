@@ -14,7 +14,8 @@
 4. [Showcase (VoiceThread video)](https://uniandes.voicethread.com/myvoice/thread/23319215)
 
 ## Semana 2
-1. [Documento del alcance](link_to_scope_document)
+1. [Documento del alcance (EDT)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389258/EDT.Proyecto1.MISW.Equipo.1.pdf)
+
 2. Hoja de trabajo e Historias
    1. [Hoja de trabajo con objetivos, restricciones y requisitos de calidad]()
    2. [Épicas e historias de usuario en la plataforma escogida (DevOps, Jira)]()
