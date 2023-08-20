@@ -1,7 +1,7 @@
 # MISW-4501-ABCJobs-Grupo 1
 
 ***
-> Todos los entregables relacionados con el proyecto se relacionan en esta página. Cada vínculo redirige al respectivo entregable.
+> Todos los entregables del proyecto ABCJobs se relacionan en esta página. Cada vínculo redirige al respectivo entregable. En caso de tener problemas con el acceso, por favor comunicarse con alguno de los integrantes.
 ***
 
 ## Integrantes
