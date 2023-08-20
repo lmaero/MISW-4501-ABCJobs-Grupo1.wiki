@@ -1,5 +1,9 @@
 # MISW-4501-ABCJobs-Grupo 1
 
+***
+> Todos los entregables relacionados con el proyecto se relacionan en esta página. Cada vínculo redirige al respectivo entregable.
+***
+
 ## Integrantes
 
 * Alonso Daniel Cantú Trejo `a.cantu@uniandes.edu.co`
