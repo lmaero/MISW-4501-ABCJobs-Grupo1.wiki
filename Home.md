@@ -19,7 +19,7 @@
 2. Hoja de trabajo e Historias
    1. [Hoja de trabajo con objetivos, restricciones y requisitos de calidad](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/blob/main/semana-2/hoja-de-trabajo.md)
    2. [Épicas e historias de usuario en la plataforma escogida (DevOps, Jira)]()
-3. [Documento de estrategia de pruebas]()
+3. [Documento de estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389318/EstrategiaPruebas-Proyecto1.pdf)
 4. [Visión de arquitectura]()
 5. [Board del proyecto]()
 6. [Showcase]()
