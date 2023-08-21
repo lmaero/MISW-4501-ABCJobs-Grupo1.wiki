@@ -21,7 +21,7 @@
 1. [Documento del alcance (EDT - PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389258/EDT.Proyecto1.MISW.Equipo.1.pdf)
 2. Hoja de trabajo e Historias
    1. [Hoja de trabajo con objetivos, restricciones y requisitos de calidad](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/blob/main/semana-2/hoja-de-trabajo.md)
-   2. [Épicas e historias de usuario en la plataforma escogida (DevOps, Jira)]()
+   2. [Épicas e historias de usuario en la plataforma escogida (DevOps, Jira)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
 3. [Documento de estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389318/EstrategiaPruebas-Proyecto1.pdf)
 4. [Visión de arquitectura (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389964/Documento.-.Vision.de.Arquitectura.pdf)
 5. [Board del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
