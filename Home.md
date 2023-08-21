@@ -25,7 +25,7 @@
 3. [Documento de estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389318/EstrategiaPruebas-Proyecto1.pdf)
 4. [Visión de arquitectura (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389964/Documento.-.Vision.de.Arquitectura.pdf)
 5. [Board del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
-6. [Showcase]()
+6. [Showcase (VoiceThread video)](https://uniandes.voicethread.com/myvoice/thread/23362338)
 
 ## Semana 3
 1. [Hoja de trabajo escenarios de calidad]()
