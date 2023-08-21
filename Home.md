@@ -1,7 +1,7 @@
 # MISW-4501-ABCJobs-Grupo 1
 
 ***
-> Todos los entregables del proyecto ABCJobs se relacionan en esta página. Cada vínculo redirige al respectivo entregable. En caso de tener problemas con el acceso, por favor comunicarse con alguno de los integrantes.
+> Todos los entregables del proyecto ABCJobs se relacionan en esta [página](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki). Cada vínculo redirige al respectivo entregable. En caso de tener problemas con el acceso, por favor comunicarse con alguno de los integrantes.
 ***
 
 ## Integrantes
@@ -33,7 +33,7 @@
 3. [Documento de estrategia de pruebas]()
 4. [Definición de frameworks y ambientes]()
 5. [Plan de trabajo y tablero]()
-6. [Showcase]()
+6. [Showcase](https://uniandes.voicethread.com/share/23362338/)
 
 ## Semana 4
 1. [Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y experimento]()
