@@ -31,7 +31,11 @@
 1. [Hoja de trabajo escenarios de calidad]()
 2. [Documento con historias de usuario (alto nivel funcional y detalladas arquitectura) en la plataforma seleccionada. Priorización.]()
 3. [Documento de estrategia de pruebas]()
-4. [Definición de frameworks y ambientes]()
+4. Definición de frameworks y ambientes
+   - Se define el framework para pruebas: Jest (unitarias), JMeter (pruebas de carga) y Cypress (Integración)
+   - Se define el framework para el componente web, alineado con test e internacionalización: React (Next.js-Frontend) - Express(Node.js-Backend)
+   - Se define el framework para el componente móvil, alineado con test e internacionalización: React Native
+   - Se define el ambiente cloud para backend, herramientas para test: Amazon Web Services
 5. [Plan de trabajo y tablero]()
 6. [Showcase](https://uniandes.voicethread.com/share/23362338/)
 
