@@ -32,10 +32,11 @@
 2. [Documento con historias de usuario (alto nivel funcional y detalladas arquitectura) en la plataforma seleccionada. Priorización.]()
 3. [Documento de estrategia de pruebas]()
 4. Definición de frameworks y ambientes
+> La selección de las siguientes herramientas fue basada en la experiencia de los integrantes del grupo, los cuales desarrollan principalmente en el ecosistema JavaScript. Esto nos permitirá disminuir el tiempo invertido en aprender y/o dominar las tecnologías a utilizar, consecuentemente la velocidad del equipo será congruente con lo planteado durante la etapa inicial del proyecto.
    - Se define el framework para pruebas: Jest (unitarias), JMeter (pruebas de carga) y Cypress (Integración)
    - Se define el framework para el componente web, alineado con test e internacionalización: React (Next.js-Frontend) - Express(Node.js-Backend)
    - Se define el framework para el componente móvil, alineado con test e internacionalización: React Native
-   - Se define el ambiente cloud para backend, herramientas para test: Amazon Web Services
+   - Se define el ambiente cloud para backend, herramientas para test: Amazon Web Services. Para la base de datos se utilizará específicamente el servicio RDS con un motor PostgreSQL.
 5. [Plan de trabajo y tablero]()
 6. [Showcase](https://uniandes.voicethread.com/share/23362338/)
 
