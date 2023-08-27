@@ -38,7 +38,7 @@
    - Se define el framework para el componente móvil, alineado con test e internacionalización: React Native
    - Se define el ambiente cloud para backend, herramientas para test: Amazon Web Services. Para la base de datos se utilizará específicamente el servicio RDS con un motor PostgreSQL.
 5. [Plan de trabajo y tablero (GitHub Project)](https://github.com/users/lmaero/projects/6)
-6. [Showcase](https://uniandes.voicethread.com/share/23362338/)
+6. [Showcase](https://voicethread.com/share/23509843/)
 
 ## Semana 4
 1. [Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y experimento]()
