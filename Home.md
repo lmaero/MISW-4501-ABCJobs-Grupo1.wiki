@@ -42,7 +42,7 @@
 
 ## Semana 4
 1. [Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y experimento]()
-2. [Refinamiento estrategia de pruebas]()
+2. [Refinamiento estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12501872/EstrategiaPruebas-Proyecto1.pdf)
 3. [Plan de trabajo y tablero]()
 4. [Showcase]()
 
