@@ -1,6 +1,12 @@
 # Modelo de componentes
 
-## Diagrama
+## Diagramas
+
+### Componentes
+![Components Diagram](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/2825ca0a-0465-4f88-982e-4722d3d1a28b)
+
+### Información
+![Information Diagram - Send Answer](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/2a4ad394-2cc5-4571-9683-3bbf2bdfeb89)
 
 ## Estilos
 
