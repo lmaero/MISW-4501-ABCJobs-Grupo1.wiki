@@ -46,5 +46,7 @@
 | Distribución de actividades por integrante |                       |                       |
 | ------------------------------------------ | --------------------- | --------------------- |
 | **Integrante**                             | **Tareas a realizar** | **Esfuerzo estimado** |
-|                                            |                       |                       |
-|                                            |                       |                       |
+| Alonso Daniel Cantu Trejo |Realizar la implementación del microservicio de autenticación <br><br> Preparar y ejecutar las pruebas en JMeter|12 horas/semana, un total de 48 horas distribuidas en semanas 4, 5, 6 y 7|
+|Camilo Andres Galvez Vidal|Crear el evaluador con el respectivo algoritmo<br><br>Crear colección de pruebas en Postman|12 horas/semana, un total de 48 horas distribuidas en semanas 4, 5, 6 y 7|
+|Diego Fernando Eslava Lozano|Realizar la implementación del microservicio de candidate management<br><br>Generar los datos para alimentar el banco de preguntas y respuestas en base de datos|12 horas/semana, un total de 48 horas distribuidas en semanas 4, 5, 6 y 7|
+|Luis Miguel Guzman Perez|Desplegar la infraestructura requerida en AWS<br><br>Contenerizar los microservicios|12 horas/semana, un total de 48 horas distribuidas en semanas 4, 5, 6 y 7|
