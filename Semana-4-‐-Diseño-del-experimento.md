@@ -20,15 +20,16 @@
 
 | Tácticas de arquitectura asociadas al experimento | Descripción |
 | ------------------------------------------------- | ----------- |
-|                                                   |             |
-|                                                   |             |
-|                                                   |             |
+| Monitor | Se utilizará la táctica de monitoreo para hacer una observación constante y registrar métricas respecto del sistema de autenticación como punto de entrada general de la aplicación. Esto permitirá detectar fallas tempranas de disponibilidad de la misma. |
 
 | Listado de componentes involucrados en el experimento |                                         |                         |
 | ----------------------------------------------------- | --------------------------------------- | ----------------------- |
-| **Componente**                                        | **Propósito y comportamiento esperado** | **Tecnología asociada** |
-|                                                       |                                         |                         |
-|                                                       |                                         |                         |
+| **Componente**                                    | **Propósito y comportamiento esperado**                                                                                                                                                                                                                                                                                                                                                                                         | **Tecnologia asociada**          |
+| API Gateway                                   | Recibir de manera centralizada y servir como unico punto de entrada para las peticiones originadas por los clientes.<br><br>Se espera que no tenga cambios en su comportamiento puesto que es un componente mediador, en contraste a los componentes que resuelven la problematica del sistema.                                                                                                                             | Express (JavaScript)         |
+| Authorizer (Authentication and Authorization) | Autenticar y autorizar las peticiones realizadas por parte del cliente, actuando como un middleware previo al acceso a la logica de negocio.<br><br>Se espera que introduzca una latencia insignificante por el uso del algoritmo de validacion del token enviado por el cliente.                                                                                                                                           | Express (JavaScript) and JWT |
+| Candidate Management                          | Valida el perfil del usuario y determina si tiene pruebas disponibles a ser evaluadas y posteriormente envia al componente evaluador en caso de ser necesario.<br><br>Se espera que las consultas que realice a la base de datos sean de un grado de complejidad bajo e introduzca la menor cantidad de latencia posible.                                                                                                   | Express (JavaScript)         |
+| Evaluator                                     | Realizar consultas a la base de datos para contrastar las respuestas de las pruebas enviadas por los aspirante. Adicionalmente, asignar un puntaje basado en la dificultad de la pregunta, ponderando y retornando el resultado de la prueba.<br><br>Se espera que este componente sea el que aumenta en mayor medida la latencia, dada la complejidad de la consulta y el tiempo de ejecucion del algoritmo de evaluacion. | Express (JavaScript)         |
+| Database (DB)                                 | Recibir consultas por parte del nivel de logica de negocio y retornar la informacion con base en la consulta realizada.<br><br>Se espera que en base al diseno de la consulta introduzca o no una cantidad considerable o minima de latencia.                                                                                                                                                                               | PostgreSQL (AWS RDS)         |
 
 | Listado de conectores involucrados en el experimento |                                              |                         |
 | ---------------------------------------------------- | -------------------------------------------- | ----------------------- |
