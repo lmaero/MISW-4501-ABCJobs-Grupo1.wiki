@@ -37,7 +37,7 @@ El objetivo principal de este componente es aportar a la mitigación o cumplimie
 #### Razonamiento
 Decidimos implementar el componente **candidate management** para dar una prioridad a los eventos recibidos por parte de cierto tipo de usuarios en el sistema, esto con la finalidad de tratar aquellos de mayor importancia primero para poder garantizar el tiempo de respuesta.
 
-El objetivo principal de este componente es aportar a la mitigación o cumplimiento de los ASR relacionados con latencia, en este caso:
+El objetivo principal de este componente es aportar al cumplimiento de los ASR relacionados con latencia, en este caso:
 
 --> Incluir la HU relacionada.
 
@@ -52,10 +52,12 @@ El objetivo principal de este componente es aportar al cumplimiento de los ASR r
 
 ## Patrones
 
+### Single Responsability
+
+Se implementa el patrón de single responsability al extraer la funcionalidad de evaluar pruebas del componente Candidate Management y asignar esa responsabilidad al componente Evaluator, el cual será el encargado de realizar las validaciones a las pruebas asignadas a un usuario. Por último, el componente Candidate Management tiene como una de sus responsabilidad principales el llevar a cabo la priorización de eventos recibidos para poder cumplir con la latencia esperada.
+
 ### Facade
 #### Razonamiento
 Se utiliza el patron de diseño facade para proveer una interfaz unica (API Gateway) que sirve como intermediador para la comunicación con los subsistemas de autenticación, lógica de negocio y persistencia. En este caso, se crearon tres 'Routers': 'CandidateRouter', 'ProjectRouter' y 'CompanyRouter', que se encargan de administrar los diferentes componentes del sistema relacionados con los candidatos, los proyectos y las compañías, respectivamente. Esto se llevó a cabo debido a que se busca introducir un único punto de entrada al sistema mediante el cual los clientes se van a comunicar con los subsistemas mediante diferentes peticiones realizadas exclusivamente al API Gateway. El patrón Facade sirve como punto de protección a los subsistemas o componentes al reducir el numero de objetos con los cuales el cliente tiene que lidiar, por lo cual facilita la interacción con el sistema. Por último promueve un bajo acoplamiento entre el subsistema y los clientes que realizan las peticiones, promoviendo de esta forma una baja latencia en el sistema.
 
-### Single Responsability
-#### Razonamiento
-Se extrae la responsabilidad del componente Candidate Management de evaluar las pruebas de los aspirates, a un componente independiente (Evaluator) para delegar el algoritmo de evaluación a este único componente. Al tener una única responsabilidad este componente es más fácil de probar, modificar y mantener.
+
