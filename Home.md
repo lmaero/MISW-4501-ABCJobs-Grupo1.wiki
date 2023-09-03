@@ -43,9 +43,11 @@
 6. [Showcase](https://voicethread.com/share/23509843/)
 
 ## Semana 4
-1. [Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y experimento]()
+1. Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y experimento
+   1. [Modelos de arquitectura, patrones detallados (GitHub Wiki)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-4-%E2%80%90-Hoja-de-Trabajo)
+   2. [Experimento (GitHub Wiki)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-4-%E2%80%90-Diseño-del-experimento)
 2. [Refinamiento estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12501872/EstrategiaPruebas-Proyecto1.pdf)
-3. [Plan de trabajo y tablero]()
+3. [Plan de trabajo y tablero (GitHub Project)](https://github.com/users/lmaero/projects/6)
 4. [Showcase]()
 
 ## Semana 5
