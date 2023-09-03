@@ -30,7 +30,7 @@ Decidimos implementar el componente **candidate management** para dar una priori
 
 El objetivo principal de este componente es aportar al cumplimiento de los ASR relacionados con latencia, en este caso:
 
---> Incluir la HU relacionada.
+Como aspirante, cuando presento una prueba, dado que el sistema opera normalmente, quiero que la siguiente pregunta (adaptada) sea devuelta en menos de 0.5 segundos
 
 ### Accesso a los recursos - Limitar tiempo de ejecución
 
@@ -39,7 +39,7 @@ Al implementar el componente **evaluator** además de llevar a cabo la evaluaci�
 
 El objetivo principal de este componente es aportar al cumplimiento de los ASR relacionados con latencia, en este caso:
 
---> Incluir la HU relacionada.
+Como aspirante, cuando presento una prueba, dado que el sistema opera normalmente, quiero que la retroalimentación de la pregunta sea devuelta en menos de 0.3 segundos
 
 ### Incremento de recursos - Mantener múltiples copias de la información.
 
