@@ -56,7 +56,7 @@
 2. [Diseño final de los experimentos que permitan validar o refutar las hipótesis de diseño]()
 3. [Refinamiento estrategia de pruebas]()
 4. [Plan de trabajo y tablero]()
-5. [Showcase]()
+5. [Showcase (VoiceThread Video)](https://uniandes.voicethread.com/myvoice/thread/24147879)
 
 ## Semana 6
 1. [Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR]()
