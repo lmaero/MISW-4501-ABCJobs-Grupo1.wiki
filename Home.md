@@ -46,7 +46,7 @@
 1. Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y experimento
    1. [Modelos de arquitectura, patrones detallados (GitHub Wiki)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-4-%E2%80%90-Hoja-de-Trabajo)
    2. [Experimento (GitHub Wiki)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-4-%E2%80%90-Diseño-del-experimento)
-2. [Refinamiento estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12501872/EstrategiaPruebas-Proyecto1.pdf)
+2. [Refinamiento estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12508203/EstrategiaPruebas-Proyecto1.pdf)
 3. [Tablero de seguimiento del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
 3. [Plan de trabajo (Jira Project)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
 4. [Showcase (VoiceThread Video)](https://uniandes.voicethread.com/myvoice/thread/24147879)
