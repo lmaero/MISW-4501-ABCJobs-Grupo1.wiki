@@ -49,14 +49,14 @@
 2. [Refinamiento estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12501872/EstrategiaPruebas-Proyecto1.pdf)
 3. [Tablero de seguimiento del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
 3. [Plan de trabajo (Jira Project)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
-4. [Showcase]()
+4. [Showcase (VoiceThread Video)](https://uniandes.voicethread.com/myvoice/thread/24147879)
 
 ## Semana 5
 1. [Documento de arquitectura refinado y detallado]()
 2. [Diseño final de los experimentos que permitan validar o refutar las hipótesis de diseño]()
 3. [Refinamiento estrategia de pruebas]()
 4. [Plan de trabajo y tablero]()
-5. [Showcase (VoiceThread Video)](https://uniandes.voicethread.com/myvoice/thread/24147879)
+5. [Showcase]()
 
 ## Semana 6
 1. [Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR]()
