@@ -62,7 +62,7 @@ El objetivo principal de este componente es aportar a la mitigación o cumplimie
 ## Patrones
 
 ### Single Responsability
-
+#### Razonamiento
 Se implementa el patrón de single responsability al extraer la funcionalidad de evaluar pruebas del componente Candidate Management y asignar esa responsabilidad al componente Evaluator, el cual será el encargado de realizar las validaciones a las pruebas asignadas a un usuario. Por último, el componente Candidate Management tiene como una de sus responsabilidad principales el llevar a cabo la priorización de eventos recibidos para poder cumplir con la latencia esperada.
 
 ### Facade
