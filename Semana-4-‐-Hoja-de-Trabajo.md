@@ -23,15 +23,6 @@ En este estilo, la aplicación se divide en varios niveles, cada una con una res
 
 ## Tácticas
 
-### Monitoring
-
-#### Razonamiento
-Dado que el punto inicial de la aplicación es el middleware de autenticación y que todas las solicitudes pasarán por este punto, decidimos implementar el **monitoring** para verificar el estado general de la aplicación en cualquier momento, aportándonos también la facilidad de introducir al sistema la detección de fallas, la congestión del sistema o incluso ataques de denegación de servicios, que aunque no está dentro de los ASR priorizados en nuestro diseño queremos tenerlo en cuenta dentro de la solución.
-
-El objetivo principal de este componente es aportar a la mitigación o cumplimiento de los ASR relacionados con desempeño, en este caso:
-
-  * Como administrador del sistema, cuando quiero saber el estado del sistema, dado que el sistema opera normalmente, quiero recibir una alerta en caso de que el componente de monitoreo detecte una falla en un tiempo no mayor a 10 segundos, teniendo en cuenta que el componente de monitoreo estará verificando el estado del sistema de autenticación en un intervalo de 5 segundos.
-
 ### Accesso a los recursos - Dar prioridad a los eventos
 
 #### Razonamiento
@@ -57,6 +48,16 @@ Se implementó el componente **DB** con la finalidad de poder crear múltiples i
 El objetivo principal de este componente es aportar al cumplimiento de los ASR relacionados con latencia, en este caso:
 
 --> Incluir la HU relacionada.
+
+### Monitoring
+
+#### Razonamiento
+Dado que el punto inicial de la aplicación es el middleware de autenticación y que todas las solicitudes pasarán por este punto, decidimos implementar el **monitoring** para verificar el estado general de la aplicación en cualquier momento, aportándonos también la facilidad de introducir al sistema la detección de fallas, la congestión del sistema o incluso ataques de denegación de servicios, que aunque no está dentro de los ASR priorizados en nuestro diseño queremos tenerlo en cuenta dentro de la solución.
+
+El objetivo principal de este componente es aportar a la mitigación o cumplimiento de los ASR relacionados con desempeño, en este caso:
+
+  * Como administrador del sistema, cuando quiero saber el estado del sistema, dado que el sistema opera normalmente, quiero recibir una alerta en caso de que el componente de monitoreo detecte una falla en un tiempo no mayor a 10 segundos, teniendo en cuenta que el componente de monitoreo estará verificando el estado del sistema de autenticación en un intervalo de 5 segundos.
+
 
 ## Patrones
 
