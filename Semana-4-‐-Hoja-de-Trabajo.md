@@ -43,7 +43,7 @@ Como aspirante, cuando presento una prueba, dado que el sistema opera normalment
 
 ### Incremento de recursos - Mantener múltiples copias de la información.
 
-Se implementó el componente **DB** con la finalidad de poder crear múltiples instancias del componente para no sufrir una degradación en el sistema en el caso de que múltiples eventos estén buscando tener acceso a determinada información del sistema.
+Se implementó el componente **DB** con la finalidad de poder crear múltiples nodos para el mismo componente para no sufrir una degradación en el sistema en el caso de que múltiples eventos estén buscando tener acceso a determinada información del sistema.
 
 El objetivo principal de este componente es aportar al cumplimiento de los ASR relacionados con latencia, en este caso:
 
