@@ -50,6 +50,14 @@ El objetivo principal de este componente es aportar al cumplimiento de los ASR r
 
 --> Incluir la HU relacionada.
 
+### Administración de los recursos - Mantener múltiples copias de la información.
+
+Se implementó el componente **DB** con la finalidad de poder crear múltiples instancias del componente para no sufrir una degradación en el sistema en el caso de que múltiples eventos estén buscando tener acceso a determinada información del sistema.
+
+El objetivo principal de este componente es aportar al cumplimiento de los ASR relacionados con latencia, en este caso:
+
+--> Incluir la HU relacionada.
+
 ## Patrones
 
 ### Single Responsability
