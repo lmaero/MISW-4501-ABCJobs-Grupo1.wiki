@@ -39,9 +39,11 @@
 
 | Tecnología asociada con el experimento | Justificación |
 | -------------------------------------- | ------------- |
-|                                        |               |
-|                                        |               |
-|                                        |               |
+| Express (Node.js) | Framework del ecosistema JavaScript para desarrollar los distintos módulos y/o componentes involucrados en el experimento |
+| JWT | Librería para generación y validación de sesiones (autenticación y autorización), que además permite la inclusión de una carga paga con insumo para las peticiones. Ofrece una capa de seguridad al cifrar los datos del usuario que se intenta autenticar. |
+| AWS (RDS, ECR, EC2) | Ecosistema de servicios de Amazon que permite crear por demanda y hacer uso de infraestructura como servicio, para desplegar aplicaciones en la nube. |
+| Docker Containers | Tecnología de contenerización de aplicaciones, manteniendo un ambiente de ejecución consistente y portable entre máquinas físicas con configuraciones variadas. |
+| Postman y JMeter | Herramientas para probar servicios o APIs que no disponen de una interfaz gráfica. JMeter usada principalmente para pruebas de carga, y Postman para crear colecciones de peticiones HTTP, ejecutarlas, documentarlas, etc. |
 
 | Distribución de actividades por integrante |                       |                       |
 | ------------------------------------------ | --------------------- | --------------------- |
