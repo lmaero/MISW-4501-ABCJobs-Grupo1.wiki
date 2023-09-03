@@ -47,7 +47,7 @@ Se implementó el componente **DB** con la finalidad de poder crear múltiples i
 
 El objetivo principal de este componente es aportar al cumplimiento de los ASR relacionados con latencia, en este caso:
 
---> Incluir la HU relacionada.
+Como administrador del sistema, cuando múltiples usuarios están enviando una prueba, dado que el sistema opera con alto tráfico, quiero el sistema soporte hasta 100 usuarios.
 
 ### Monitoring
 
