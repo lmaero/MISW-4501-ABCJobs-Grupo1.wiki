@@ -2,6 +2,8 @@
 
 ***
 > Todos los entregables del proyecto ABCJobs se relacionan en esta [página](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki). Cada vínculo redirige al respectivo entregable. En caso de tener problemas con el acceso, por favor comunicarse con alguno de los integrantes.
+
+> Por favor recordar que la velocidad del equipo fue calculada en la entrega de la Semana 2, referirse al documento Visión de arquitectura (PDF)
 ***
 
 ## Integrantes
