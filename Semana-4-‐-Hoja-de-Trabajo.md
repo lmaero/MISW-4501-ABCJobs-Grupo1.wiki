@@ -1,8 +1,6 @@
-# Modelo de componentes
+# Vistas y Modelos
 
-## Diagramas
-
-### Componentes
+### Vista funcional - Modelo C&C
 
 En el siguiente diagrama se resaltan los componentes a los que se aplica una táctica o un patrón, y se resalta en morado el flujo de comunicación que estará involucrado en el experimento a realizar. En rojo se resalta el componente monitor introducido, en azul el detalle de la fachada implementada en el API Gateway, en verde, el estilo N-niveles, en naranja, la extracción del componente Evaluator, en lila, el componente API Gateway que se asociará al patrón Abierto-Cerrado y en celeste, el componente DB que se le asociará el patrón Singleton. El análisis y razonamiento de estos cambios se encuentra más abajo en este documento.
 
@@ -10,11 +8,11 @@ En el siguiente diagrama se resaltan los componentes a los que se aplica una tá
 
 
 
-### Despliegue
+### Vista despliegue - Modelo Despliegue
 Se puede evidenciar en color rojo que el componente monitor va a ser desplegado en su propio contenedor, la lógica detalla de por qué se llevará a cabo de esta forma, se encuentra más abajo en el documento.
 ![265130200-237dcf57-420f-4658-9d65-ecab9a13f8dc](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/2b30ca6a-d1c3-45ba-8aad-6f4db98dc7aa)
 
-### Información
+### Vista Información - Modelo Informació
 ![Information Diagram - Send Answer](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/2a4ad394-2cc5-4571-9683-3bbf2bdfeb89)
 
 ## Estilos
