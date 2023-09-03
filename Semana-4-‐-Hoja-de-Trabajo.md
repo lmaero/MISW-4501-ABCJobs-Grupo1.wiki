@@ -24,7 +24,7 @@ En este estilo, la aplicación se divide en varios niveles, cada una con una res
 
 ## Tácticas
 
-### Accesso a los recursos - Dar prioridad a los eventos
+### Acceso a los recursos - Dar prioridad a los eventos
 
 #### Razonamiento
 Decidimos implementar el componente **candidate management** para dar una prioridad a los eventos recibidos por parte de cierto tipo de usuarios en el sistema, esto con la finalidad de tratar aquellos de mayor importancia primero para poder garantizar el tiempo de respuesta.
