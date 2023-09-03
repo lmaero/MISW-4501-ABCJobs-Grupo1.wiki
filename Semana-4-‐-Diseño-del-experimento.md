@@ -34,8 +34,10 @@
 | Listado de conectores involucrados en el experimento |                                              |                         |
 | ---------------------------------------------------- | -------------------------------------------- | ----------------------- |
 | **Conector**                                         | **Comportamiento deseado en el experimento** | **Tecnología asociada** |
-|                                                      |                                              |                         |
-|                                                      |                                              |                         |
+| API (Gateway) | Recibir las peticiones enviadas por parte del cliente a través de internet a endpoints públicamente expuestos. Se desea que el API esté disponible en todas las zonas geográficas desde donde se ejecutarán las pruebas. | Express (Node.js), AWS |
+| Middleware (Auth Systems) | Recibir las peticiones desde el API Gateway y validar, autenticar y/o autorizar los datos de identidad del client para permitir o denegar el acceso a los recursos ofrecidos por el nivel de lógica de negocio | Express (Node.js), Docker containers, AWS (EC2) |
+| Candidate API | Recibir la carga paga del token validado por el middleware de autenticación y perfilar el usuario y los datos enviados para determinar si se debe enviar la información al componente Evaluator. | Express (Node.js), Docker containers, AWS (EC2) |
+| Database Services | Recibir las consultas emitidas por parte de los componentes Candidate API y Evaluator, para recuperar información relacionada con las pruebas y/o respuestas presentadas por los aspirantes. | AWS (RDS) |
 
 | Tecnología asociada con el experimento | Justificación |
 | -------------------------------------- | ------------- |
