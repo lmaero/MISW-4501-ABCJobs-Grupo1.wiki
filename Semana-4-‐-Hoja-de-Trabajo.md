@@ -4,9 +4,10 @@
 
 ### Componentes
 
-En el siguiente diagrama se resaltan los componentes a los que se aplica una táctica o un patrón, y se resalta en morado el flujo de comunicación que estará involucrado en el experimento a realizar. En rojo se resalta el componente monitor introducido, en azul el detalle de la fachada implementada en el API Gateway, en verde, el estilo N-niveles y en naranja la extracción del componente Evaluator. El análisis y razonamiento de estos cambios se encuentra más abajo en este documento.
+En el siguiente diagrama se resaltan los componentes a los que se aplica una táctica o un patrón, y se resalta en morado el flujo de comunicación que estará involucrado en el experimento a realizar. En rojo se resalta el componente monitor introducido, en azul el detalle de la fachada implementada en el API Gateway, en verde, el estilo N-niveles, en naranja, la extracción del componente Evaluator, en lila, el componente API Gateway que se asociará al patrón Abierto-Cerrado y en celeste, el componente DB que se le asociará el patrón Singleton. El análisis y razonamiento de estos cambios se encuentra más abajo en este documento.
 
-![265132083-260eb2f5-7031-473c-847c-55951c5825f6](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/a8f01d8b-c743-486c-888a-b21419dbf43d)
+![265236386-a8f01d8b-c743-486c-888a-b21419dbf43d](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/98992754/bb98b1ce-106d-46f7-ac8c-58435ce72303)
+
 
 
 ### Despliegue
