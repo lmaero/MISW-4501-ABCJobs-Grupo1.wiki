@@ -58,7 +58,7 @@
 4. Plan de trabajo y tablero
    1. [Tablero de seguimiento del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
    2. [Plan de trabajo (Jira Project)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
-5. [Showcase]()
+5. [Showcase (VoiceThread Video)](https://voicethread.com/share/24218756/)
 
 ## Semana 6
 1. [Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR]()
