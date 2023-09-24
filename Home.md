@@ -73,7 +73,7 @@
 
 ## Semana 7
 1. [Versión final del prototipo]()
-2. [Resultados finales de experimentación]()
+2. [Resultados finales de experimentación](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Resultados-del-experimento)
 3. [Documento de arquitectura ajustado]()
 4. [Versión inicial del plan de trabajo Proyecto Final 2]()
 5. [Plan de trabajo y tablero]()
