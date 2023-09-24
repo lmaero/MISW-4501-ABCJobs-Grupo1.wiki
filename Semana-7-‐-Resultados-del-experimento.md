@@ -75,3 +75,4 @@ La hipótesis propuesta de tener una latencia inferior a 300ms desde cualquier u
 1. Utilizar hashes (índices) en la base de datos para poder tener un tiempo de búsqueda de la información más rápido.
 2. Desplegar instancias de AWS más cercanas a Chile para agilizar su consulta (se propone Brasil como ubicación más cercana).
 
+Por lo tanto, los estilos, tácticas y patrones propuestos en la arquitectura de la aplicación pueden ser considerados efectivos, puesto que la latencia no excede en gran proporción los 300ms propuestos, a pesar de que la zona de despliegue y la zona más lejana de la solicitud están distanciadas por aproximadamente 8.500 Km 
