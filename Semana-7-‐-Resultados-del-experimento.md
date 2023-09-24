@@ -2,7 +2,7 @@
 
 ### Objetivo del experimento
 
-El experimento consistió en medir el tiempo de respuesta promedio a una evaluación desde México, Colombia y Chile, buscando que el tiempo promedio sea inferior a 300ms desde cualquiera de las ubicaciones.
+El experimento consistió en medir el tiempo de respuesta promedio a una evaluación desde México, Colombia y Chile, buscando que la latencia sea inferior a 300ms desde cualquiera de las ubicaciones.
 
 ### Instancia de AWS EC2 Medium 
 
