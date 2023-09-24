@@ -80,7 +80,7 @@
 4. [Versión inicial del plan de trabajo Proyecto Final 2 (GitHub Projects - Roadmap view with start and end date, issues per sprint with subtasks assigned to each member)](https://github.com/users/lmaero/projects/6/views/4)
 5. Plan de trabajo y tablero
    1. [Tablero de seguimiento del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
-   2. [Plan de trabajo (Jira Project)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
+   2. [Plan de trabajo (Jira Project with acceptance criteria for sprint 1 and mockups for all the sprints)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
 6. [Showcase (Voice Thread)](https://voicethread.com/share/24504418/)
 
 ## Semana 8
