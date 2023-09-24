@@ -68,5 +68,10 @@ La tercera prueba desde Chile dio como resultado un tiempo de 175ms de respuesta
 Las pruebas desde Chile tomaron un promedio de 317ms.
 
 
+### Conclusión del experimento
 
+La hipótesis propuesta de tener una latencia inferior a 300ms desde cualquier ubicación donde se hiciera el requerimiento NO se cumplió desde Chile pero si se cumplió desde México y Colombia, por lo cual se deberán de tomar acciones para reducir la latencia desde chile, algunas de las opciones para la reducción de la latencia son:
+
+1.- Utilizar hashes en la base de datos para poder tener un tiempo de búsqueda de la información más rápido.
+2.- Desplegar instancias de AWS más cercanas a Chile para agilizar su consulta (se propone Brasil como ubicación más cercana).
 
