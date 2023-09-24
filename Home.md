@@ -78,6 +78,8 @@
 2. [Resultados finales de experimentación (GitHub Wiki)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Resultados-del-experimento)
 3. [Documento de arquitectura ajustado (GitHub Wiki)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Documento-de-Arquitectura)
 4. [Versión inicial del plan de trabajo Proyecto Final 2 (GitHub Projects - Roadmap view with start and end date, issues per sprint with subtasks assigned to each member)](https://github.com/users/lmaero/projects/6/views/4)
+<img width="1840" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/a4339a94-daac-4417-b615-bf1c9c5c8a6b">
+
    1. [Sprint 1](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/issues/20)
    2. [Sprint 2](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/issues/21)
    3. [Sprint 3](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/issues/22)
