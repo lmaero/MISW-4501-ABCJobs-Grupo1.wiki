@@ -18,8 +18,6 @@ El experimento consistió en medir el tiempo de respuesta promedio a una evaluac
 <img width="1395" alt="Screen Shot 2023-09-24 at 11 27 03" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/98667174/c21c7802-a4b3-49cc-8ace-68609263207f">
 
 
-
-
 ### Pruebas desde México
 
 La primera prueba desde México dio como resultado un tiempo de 94ms de respuesta.
@@ -34,6 +32,24 @@ La tercera prueba desde México dio como resultado un tiempo de 100ms de respues
 
 Las pruebas desde México tomaron un promedio de 122ms.
 
+
+
+
+### Pruebas desde Colombia
+
+La primera prueba desde Colombia dio como resultado un tiempo de 209ms de respuesta.
+![WhatsApp Image 2023-09-24 at 11 33 09 AM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/8696cb8b-1e61-40f6-99d4-5aecf856f612)
+
+
+La segunda prueba desde Colombia dio como resultado un tiempo de 203ms de respuesta.
+![WhatsApp Image 2023-09-24 at 11 33 29 AM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/ded77dc4-65c5-4ba5-a962-c5c7c029e978)
+
+
+La tercera prueba desde Colombia dio como resultado un tiempo de 103ms de respuesta.
+![WhatsApp Image 2023-09-24 at 11 33 43 AM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/a1d39174-60fc-4d0a-b2ee-95dc3ad7e7e0)
+
+
+Las pruebas desde Colombia tomaron un promedio de 171ms.
 
 
 
