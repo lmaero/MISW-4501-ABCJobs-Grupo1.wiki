@@ -51,5 +51,22 @@ La tercera prueba desde Colombia dio como resultado un tiempo de 103ms de respue
 
 Las pruebas desde Colombia tomaron un promedio de 171ms.
 
+### Pruebas desde Chile
+
+La primera prueba desde Chile dio como resultado un tiempo de 410ms de respuesta.
+
+![Chile-1](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/98667174/4eba06ff-8213-40f6-a63b-bf6a6a5ede94)
+
+La segunda prueba desde Chile dio como resultado un tiempo de 366ms de respuesta.
+![Chile-2](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/98667174/fa68e019-ff3e-40db-8068-9c4337bb3bf2)
+
+
+La tercera prueba desde Chile dio como resultado un tiempo de 175ms de respuesta.
+![Chile-3](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/98667174/f68586fc-f540-4b73-9bae-51919efa3ab5)
+
+
+Las pruebas desde Chile tomaron un promedio de 317ms.
+
+
 
 
