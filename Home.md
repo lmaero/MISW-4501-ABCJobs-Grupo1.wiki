@@ -72,12 +72,16 @@
 5. [Video con evidencias (VoiceThread Video)](https://uniandes.voicethread.com/share/24370386/)
 
 ## Semana 7
-1. [Versión final del prototipo]()
+1. Versión final del prototipo
+   1. [Prototipo móvil (Figma)](https://www.figma.com/proto/ykSm8qTuT4Vohss6hWOSX6/Prototipo-Movil-ABC-Jobs?node-id=1-6&starting-point-node-id=1%3A6&locale=en)
+   2. [Prototipo web (Next.js app)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/tree/develop/front-web)
 2. [Resultados finales de experimentación](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Resultados-del-experimento)
-3. [Documento de arquitectura ajustado]()
-4. [Versión inicial del plan de trabajo Proyecto Final 2]()
-5. [Plan de trabajo y tablero]()
-6. [Showcase]()
+3. [Documento de arquitectura ajustado](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Documento-de-Arquitectura)
+4. [Versión inicial del plan de trabajo Proyecto Final 2 (GitHub Projects](https://github.com/users/lmaero/projects/6/views/4)
+5. Plan de trabajo y tablero
+   1. [Tablero de seguimiento del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
+   2. [Plan de trabajo (Jira Project)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
+6. [Showcase (Voice Thread)](https://voicethread.com/share/24504418/)
 
 ## Semana 8
 1. [Documento final de arquitectura Proyecto I]()
