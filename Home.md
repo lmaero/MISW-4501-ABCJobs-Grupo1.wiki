@@ -91,6 +91,7 @@
 ## Semana 8
 1. Documento final de arquitectura Proyecto I
    1. [Hoja de trabajo con objetivos, restricciones y requisitos de calidad](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-2-%E2%80%90-Objetivos-Restricciones)
+   2. [Visión de arquitectura (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389964/Documento.-.Vision.de.Arquitectura.pdf)
 2. [Historias de usuario detalladas del Sprint 1 del Proyecto 2]()
 3. [Presentación del prototipo web/móvil final]()
 4. [Documento de lecciones aprendidas Proyecto I]()
