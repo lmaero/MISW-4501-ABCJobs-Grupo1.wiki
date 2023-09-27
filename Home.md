@@ -30,7 +30,7 @@
 6. [Showcase (VoiceThread video)](https://uniandes.voicethread.com/myvoice/thread/23362338)
 
 ## Semana 3
-1. [Hoja de trabajo escenarios de calidad (GitHub)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/blob/main/docs/hoja-de-trabajo.md)
+1. [Hoja de trabajo escenarios de calidad (GitHub)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-2-%E2%80%90-Objetivos-Restricciones)
 2. [Documento con historias de usuario (alto nivel funcional y detalladas arquitectura) en la plataforma seleccionada. Priorización. (Jira)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
 3. [Documento de estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389318/EstrategiaPruebas-Proyecto1.pdf)
 4. Definición de frameworks y ambientes
