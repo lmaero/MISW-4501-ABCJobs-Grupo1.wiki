@@ -95,6 +95,7 @@
    3. [Refinamiento estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12508203/EstrategiaPruebas-Proyecto1.pdf)
    4. [Definición de frameworks y ambientes](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki#semana-3)
    5. [Documento de Arquitectura](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Documento-de-Arquitectura)
+   6. [Diseño del experimento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-5-%E2%80%90-Refinamiento-del-Experimento)
 2. [Historias de usuario detalladas del Sprint 1 del Proyecto 2]()
 3. [Presentación del prototipo web/móvil final]()
 4. [Documento de lecciones aprendidas Proyecto I]()
