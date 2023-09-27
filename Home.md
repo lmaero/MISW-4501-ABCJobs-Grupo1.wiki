@@ -101,6 +101,6 @@
 3. Presentación del prototipo web/móvil final
    1. [Prototipo móvil (Figma)](https://www.figma.com/file/ykSm8qTuT4Vohss6hWOSX6/Prototipo-Movil-ABC-Jobs?type=design&node-id=0%3A1&mode=design&t=uTAAMl9869WPADkT-1)
    2. [Prototipo web (Next.js app)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/tree/develop/front-web)
-4. [Documento de lecciones aprendidas Proyecto I]()
+4. [Documento de lecciones aprendidas Proyecto I (GitHub Wiki)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-8-%E2%80%90-Lecciones-aprendidas-Proyecto-I)
 5. [Plan de trabajo y tablero cerrados (GitHub Project)](https://github.com/users/lmaero/projects/6)
 6. [Showcase]()
