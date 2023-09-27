@@ -97,10 +97,10 @@
    5. [Documento de Arquitectura](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Documento-de-Arquitectura)
    6. [Diseño del experimento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-5-%E2%80%90-Refinamiento-del-Experimento)
    7. [Resultados del experimento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Resultados-del-experimento)
-2. [Historias de usuario detalladas del Sprint 1 del Proyecto 2](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
+2. [Historias de usuario detalladas del Sprint 1 del Proyecto 2 (Jira Backlog)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
 3. Presentación del prototipo web/móvil final
    1. [Prototipo móvil (Figma)](https://www.figma.com/file/ykSm8qTuT4Vohss6hWOSX6/Prototipo-Movil-ABC-Jobs?type=design&node-id=0%3A1&mode=design&t=uTAAMl9869WPADkT-1)
    2. [Prototipo web (Next.js app)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/tree/develop/front-web)
 4. [Documento de lecciones aprendidas Proyecto I]()
-5. [Plan de trabajo y tablero cerrados](https://github.com/users/lmaero/projects/6)
+5. [Plan de trabajo y tablero cerrados (GitHub Project)](https://github.com/users/lmaero/projects/6)
 6. [Showcase]()
