@@ -90,17 +90,17 @@
 
 ## Semana 8
 1. Documento final de arquitectura Proyecto I
-   1. [Hoja de trabajo con objetivos, restricciones y requisitos de calidad](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-2-%E2%80%90-Objetivos-Restricciones)
-   2. [Visión de arquitectura (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389964/Documento.-.Vision.de.Arquitectura.pdf)
-   3. [Refinamiento estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12508203/EstrategiaPruebas-Proyecto1.pdf)
-   4. [Definición de frameworks y ambientes](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki#semana-3)
-   5. [Documento de Arquitectura](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Documento-de-Arquitectura)
-   6. [Diseño del experimento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-5-%E2%80%90-Refinamiento-del-Experimento)
-   7. [Resultados del experimento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Resultados-del-experimento)
-2. [Historias de usuario detalladas del Sprint 1 del Proyecto 2 (Jira Backlog)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
+   1. [Hoja de trabajo con objetivos, restricciones y requisitos de calidad](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-2-%E2%80%90-Objetivos-Restricciones) _**Diego Eslava**_
+   2. [Visión de arquitectura (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389964/Documento.-.Vision.de.Arquitectura.pdf) _**Alonso Cantu**_
+   3. [Refinamiento estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12508203/EstrategiaPruebas-Proyecto1.pdf) _**Alonso Cantu**_
+   4. [Definición de frameworks y ambientes](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki#semana-3) _**Luis Miguel Guzman**_
+   5. [Documento de Arquitectura](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Documento-de-Arquitectura) _**Diego Eslava**_
+   6. [Diseño del experimento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-5-%E2%80%90-Refinamiento-del-Experimento) _**Camilo Gálvez**_
+   7. [Resultados del experimento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Resultados-del-experimento) _**Camilo Gálvez**_
+2. [Historias de usuario detalladas del Sprint 1 del Proyecto 2 (Jira Backlog)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible) _**Luis Miguel Guzman**_
 3. Presentación del prototipo web/móvil final
-   1. [Prototipo móvil (Figma)](https://www.figma.com/file/ykSm8qTuT4Vohss6hWOSX6/Prototipo-Movil-ABC-Jobs?type=design&node-id=0%3A1&mode=design&t=uTAAMl9869WPADkT-1)
-   2. [Prototipo web (Next.js app)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/tree/develop/front-web)
-4. [Documento de lecciones aprendidas Proyecto I (GitHub Wiki)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-8-%E2%80%90-Lecciones-aprendidas-Proyecto-I)
+   1. [Prototipo móvil (Figma)](https://www.figma.com/file/ykSm8qTuT4Vohss6hWOSX6/Prototipo-Movil-ABC-Jobs?type=design&node-id=0%3A1&mode=design&t=uTAAMl9869WPADkT-1) _**Diego Eslava**_
+   2. [Prototipo web (Next.js app)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/tree/develop/front-web) _**Luis Miguel Guzman**_
+4. [Documento de lecciones aprendidas Proyecto I (GitHub Wiki)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-8-%E2%80%90-Lecciones-aprendidas-Proyecto-I) _**Camilo Gálvez**_
 5. [Plan de trabajo y tablero cerrados (GitHub Project)](https://github.com/users/lmaero/projects/6)
 6. [Showcase]()
