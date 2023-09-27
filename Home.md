@@ -99,6 +99,7 @@
    - Se define el framework para el componente web, alineado con test e internacionalización: React (Next.js-Frontend) - Express(Node.js-Backend)
    - Se define el framework para el componente móvil, alineado con test e internacionalización: React Native
    - Se define el ambiente cloud para backend, herramientas para test: Amazon Web Services. Para la base de datos se utilizará específicamente el servicio RDS con un motor PostgreSQL.
+    5. [Documento de Arquitectura](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-7-%E2%80%90-Documento-de-Arquitectura)
 2. [Historias de usuario detalladas del Sprint 1 del Proyecto 2]()
 3. [Presentación del prototipo web/móvil final]()
 4. [Documento de lecciones aprendidas Proyecto I]()
