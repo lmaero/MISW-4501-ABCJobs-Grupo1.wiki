@@ -1,3 +1,46 @@
+# MISW-4501-ABCJobs-Grupo 1
+
+> Todos los entregables del proyecto ABCJobs se relacionan en esta [página](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki). Cada vínculo redirige al respectivo entregable. En caso de tener problemas con el acceso, por favor comunicarse con alguno de los integrantes.
+
+## Integrantes
+
+* Alonso Daniel Cantú Trejo `a.cantu@uniandes.edu.co`
+* Camilo Andres Gálvez Vidal `c.galvezv@uniandes.edu.co`
+* Diego Fernando Eslava Lozano `d.eslava@uniandes.edu.co`
+* Luis Miguel Guzmán Pérez `lm.guzmanp1@uniandes.edu.co`
+
+# Tabla de Contenido
+
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
+- [Definición del problema](#definición-del-problema)
+   * [Objetivos del proyecto](#objetivos-del-proyecto)
+   * [Criterios de evaluación de los objetivos](#criterios-de-evaluación-de-los-objetivos)
+   * [Alcance de la solución](#alcance-de-la-solución)
+   * [Suposiciones](#suposiciones)
+   * [Restricciones](#restricciones)
+   * [Factores generales de riesgo](#factores-generales-de-riesgo)
+   * [Interesados](#interesados)
+   * [Hitos principales](#hitos-principales)
+- [Solución propuesta](#solución-propuesta)
+   * [Objetivos de Negocio](#objetivos-de-negocio)
+- [Restricciones de Negocio](#restricciones-de-negocio)
+- [Restricciones de Tecnología](#restricciones-de-tecnología)
+- [Requisitos de Calidad](#requisitos-de-calidad)
+   * [Identificación Atributos](#identificación-atributos)
+   * [Especificación de Escenarios](#especificación-de-escenarios)
+   * [Requisitos de calidad con prioridad](#requisitos-de-calidad-con-prioridad)
+- [Arquitectura](#arquitectura)
+   * [Vistas y Modelos](#vistas-y-modelos)
+   * [Estilos](#estilos)
+   * [Tácticas](#tácticas)
+   * [Patrones](#patrones)
+   * [Definición de frameworks y ambientes](#definición-de-frameworks-y-ambientes)
+   * [Diseño del experimento](#diseño-del-experimento)
+   * [Resultados](#resultados)
+
+<!-- TOC end -->
+
 # Definición del problema
 
 El reclutamiento de personal para las empresas muchas veces puede ser un proceso
