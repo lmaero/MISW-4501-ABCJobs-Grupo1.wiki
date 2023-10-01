@@ -96,4 +96,4 @@
    2. [Prototipo web (Next.js app)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/tree/develop/front-web)
 4. [Documento de lecciones aprendidas Proyecto I (GitHub Wiki)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-8-%E2%80%90-Lecciones-aprendidas-Proyecto-I)
 5. [Plan de trabajo y tablero cerrados (GitHub Project)](https://github.com/users/lmaero/projects/6)
-6. [Showcase]()
+6. [Showcase (Voice Thread Video)](https://uniandes.voicethread.com/share/24618622/)
