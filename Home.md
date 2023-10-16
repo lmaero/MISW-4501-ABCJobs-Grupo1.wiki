@@ -1,10 +1,6 @@
 # MISW-4501-ABCJobs-Grupo 1
 
-***
 > Todos los entregables del proyecto ABCJobs se relacionan en esta [página](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki). Cada vínculo redirige al respectivo entregable. En caso de tener problemas con el acceso, por favor comunicarse con alguno de los integrantes.
-
-> Por favor recordar que la velocidad del equipo fue calculada en la entrega de la [Semana 2](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki#semana-2), referirse al documento Visión de arquitectura (PDF)
-***
 
 ## Integrantes
 
@@ -13,6 +9,23 @@
 * Diego Fernando Eslava Lozano `d.eslava@uniandes.edu.co`
 * Luis Miguel Guzmán Pérez `lm.guzmanp1@uniandes.edu.co`
 
+# Proyecto Final II
+## Semana 1
+
+* Configuración del ambiente de trabajo DevOps
+  * [Parametrización de integración continua / despliegue continuo]()
+  * [Sprint Backlog y asignación por integrante]()
+  * [Commits / Pull Request]()
+  * [Flujo de trabajo y estrategia de versionamiento]()
+  * [Ejecución de pruebas]()
+* Evidencias de avance semanal
+  * Burn-down chart
+  * Velocity chart
+  * Value chart
+* [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
+* [Video con evidencias]()
+
+# Proyecto Final I
 ## Semana 1
 1. [Épicas y features asociados al proyecto (Jira Backlog)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
 2. [Acta de constitución (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12330354/Acta.de.constitucion.ABC.pdf)
