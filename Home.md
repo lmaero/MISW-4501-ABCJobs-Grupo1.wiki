@@ -13,11 +13,24 @@
 ## Semana 1
 
 * Configuración del ambiente de trabajo DevOps
-  * [Parametrización de integración continua / despliegue continuo]()
-  * [Sprint Backlog y asignación por integrante]()
-  * [Commits / Pull Request]()
-  * [Flujo de trabajo y estrategia de versionamiento]()
-  * [Ejecución de pruebas]()
+  * Parametrización de integración continua / despliegue continuo
+    * [CI/CD Pipeline YAML](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/blob/develop/.github/workflows/ci.yml)
+    * [Actions Run](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/actions/runs/6528077115)
+  * [Sprint Backlog y asignación por integrante](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?selectedIssue=ABC-46)
+  * Commits / Pull Request
+    * [Commits](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/commits/develop)
+    * [Pull Requests](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/pulls?q=is%3Apr+is%3Aclosed)
+  * [Flujo de trabajo y estrategia de versionamiento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/releases/tag/v0.2.0)
+    * [Flujo de trabajo](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Flujo-de-Trabajo)
+    * Estrategia de versionamiento
+      > Usamos [Semantic Versioning](https://semver.org) simplificando de la siguiente manera: La versión MAJOR cuando realices cambios en la API que sean incompatibles. La versión MINOR cuando agregues funcionalidad de manera compatible hacia atrás. La versión PATCH cuando realices correcciones de errores compatibles hacia atrás.
+  * Ejecución de pruebas
+    > Jest 
+    <img width="894" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/5196b7e9-ff84-4631-94da-2ae089319d6c">
+
+    > Cypress
+    <img width="1840" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/b12b745d-9137-42c3-8afb-abaade56a696">
+
 * Evidencias de avance semanal
   * Burn-down chart
   * Velocity chart
