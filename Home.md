@@ -33,8 +33,14 @@
 
 * Evidencias de avance semanal
   * Burn-down chart
+   <img width="363" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/b88c4521-4bf7-41cf-903e-541bf3355663">
+
   * Velocity chart
+   <img width="745" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/2f9967fb-08cb-414b-af24-623c8464abd8">
+
   * Value chart
+   <img width="732" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/8700c63a-e834-4936-8fa7-15fe34164251">
+
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
 * [Video con evidencias]()
 
