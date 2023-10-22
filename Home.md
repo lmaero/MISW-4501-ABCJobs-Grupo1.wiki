@@ -70,10 +70,20 @@
 <img width="1268" alt="Captura de pantalla 2023-10-22 a la(s) 10 58 38 a  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/06184ab3-ae7d-452c-b271-2ea2411035a2">
 
   * Velocity chart
-   <img width="745" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/2f9967fb-08cb-414b-af24-623c8464abd8">
+<img width="359" alt="Captura de pantalla 2023-10-22 a la(s) 12 35 38 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/d4753c6a-fbbe-4cd0-9749-f27124e95922">
 
   * Value chart
-   <img width="732" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/8700c63a-e834-4936-8fa7-15fe34164251">
+<img width="362" alt="Captura de pantalla 2023-10-22 a la(s) 12 17 46 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/c06488f7-971c-468c-9b89-decd7eca4dc6">
+
+  * Release burndown chart
+<img width="363" alt="Captura de pantalla 2023-10-22 a la(s) 12 35 47 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/86b058b4-3380-4595-826b-65daf0d10fcd">
+
+  * Codecoverage chart
+
+  * Retrospectiva
+
+* [Historias de Usuario Detalladas Sprint 2](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
+Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
 * [Video con evidencias](https://uniandes.voicethread.com/share/24925101/)
