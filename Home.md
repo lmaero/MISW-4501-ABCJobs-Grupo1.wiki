@@ -44,6 +44,57 @@
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
 * [Video con evidencias](https://uniandes.voicethread.com/share/24925101/)
 
+## Semana 1
+
+* Configuración del ambiente de trabajo DevOps
+  * Parametrización de integración continua / despliegue continuo
+    * [CI/CD Pipeline YAML](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/blob/develop/.github/workflows/ci.yml)
+    * [Actions Run](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/actions/runs/6528077115)
+  * [Sprint Backlog y asignación por integrante](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?selectedIssue=ABC-46)
+  * Commits / Pull Request
+    * [Commits](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/commits/develop)
+    * [Pull Requests](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/pulls?q=is%3Apr+is%3Aclosed)
+  * [Flujo de trabajo y estrategia de versionamiento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/releases/tag/v0.2.0)
+    * [Flujo de trabajo](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Flujo-de-Trabajo)
+    * Estrategia de versionamiento
+      > Usamos [Semantic Versioning](https://semver.org) simplificando de la siguiente manera: La versión MAJOR cuando realices cambios en la API que sean incompatibles. La versión MINOR cuando agregues funcionalidad de manera compatible hacia atrás. La versión PATCH cuando realices correcciones de errores compatibles hacia atrás.
+  * Ejecución de pruebas
+    > Jest 
+    <img width="894" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/5196b7e9-ff84-4631-94da-2ae089319d6c">
+
+    > Cypress
+    <img width="1840" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/b12b745d-9137-42c3-8afb-abaade56a696">
+
+* Evidencias de avance semanal
+  * Burn-down chart
+   <img width="363" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/b88c4521-4bf7-41cf-903e-541bf3355663">
+
+  * Velocity chart
+   <img width="745" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/2f9967fb-08cb-414b-af24-623c8464abd8">
+
+  * Value chart
+   <img width="732" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/8700c63a-e834-4936-8fa7-15fe34164251">
+
+* [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
+* [Video con evidencias](https://uniandes.voicethread.com/share/24925101/)
+
+# Proyecto Final I
+## Semana 1
+1. [Épicas y features asociados al proyecto (Jira Backlog)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
+2. [Acta de constitución (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12330354/Acta.de.constitucion.ABC.pdf)
+3. [Board del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
+4. [Showcase (VoiceThread video)](https://uniandes.voicethread.com/myvoice/thread/23319215)
+
+## Semana 2
+1. [Documento del alcance (EDT - PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389258/EDT.Proyecto1.MISW.Equipo.1.pdf)
+2. Hoja de trabajo e Historias
+   1. [Hoja de trabajo con objetivos, restricciones y requisitos de calidad](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-2-%E2%80%90-Objetivos-Restricciones)
+   2. [Épicas e historias de usuario en la plataforma escogida (DevOps, Jira)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
+3. [Documento de estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389318/EstrategiaPruebas-Proyecto1.pdf)
+4. [Visión de arquitectura (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389964/Documento.-.Vision.de.Arquitectura.pdf)
+5. [Board del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
+6. [Showcase (VoiceThread video)](https://uniandes.voicethread.com/myvoice/thread/23362338)
+
 # Proyecto Final I
 ## Semana 1
 1. [Épicas y features asociados al proyecto (Jira Backlog)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
