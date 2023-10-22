@@ -70,17 +70,17 @@
 <img width="1268" alt="Captura de pantalla 2023-10-22 a la(s) 10 58 38 a  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/06184ab3-ae7d-452c-b271-2ea2411035a2">
 
   * Velocity chart
-<img width="359" alt="Captura de pantalla 2023-10-22 a la(s) 12 35 38 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/d4753c6a-fbbe-4cd0-9749-f27124e95922">
+<img width="529" alt="Captura de pantalla 2023-10-22 a la(s) 1 24 38 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/74e8b1b0-f832-473c-bbaf-a20c2294ca28">
 
   * Value chart
-<img width="362" alt="Captura de pantalla 2023-10-22 a la(s) 12 17 46 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/c06488f7-971c-468c-9b89-decd7eca4dc6">
+<img width="523" alt="Captura de pantalla 2023-10-22 a la(s) 1 24 31 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/ef0061ac-4bf5-479a-b830-2198d4eb8af4">
 
   * Release burndown chart
-<img width="363" alt="Captura de pantalla 2023-10-22 a la(s) 12 35 47 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/86b058b4-3380-4595-826b-65daf0d10fcd">
+<img width="509" alt="Captura de pantalla 2023-10-22 a la(s) 1 24 45 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/ce439246-873e-4993-ad17-3b0c68a11877">
 
   * Codecoverage chart
 
-<img width="359" alt="Captura de pantalla 2023-10-22 a la(s) 1 20 32 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/b1b824f6-313b-4d87-a0f6-24826fa400ec">
+<img width="553" alt="Captura de pantalla 2023-10-22 a la(s) 1 24 53 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/cd76b91c-4da1-4428-a052-7f3ebbafe734">
 
 
   * Retrospectiva
