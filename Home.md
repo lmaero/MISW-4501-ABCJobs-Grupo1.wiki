@@ -67,7 +67,7 @@
 
 * Evidencias de avance semanal
   * Burn-down chart
-   <img width="363" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/b88c4521-4bf7-41cf-903e-541bf3355663">
+<img width="1268" alt="Captura de pantalla 2023-10-22 a la(s) 10 58 38 a  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/06184ab3-ae7d-452c-b271-2ea2411035a2">
 
   * Velocity chart
    <img width="745" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/2f9967fb-08cb-414b-af24-623c8464abd8">
