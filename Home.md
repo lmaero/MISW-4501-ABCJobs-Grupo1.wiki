@@ -44,7 +44,7 @@
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
 * [Video con evidencias](https://uniandes.voicethread.com/share/24925101/)
 
-## Semana 1
+## Semana 2
 
 * Configuración del ambiente de trabajo DevOps
   * Parametrización de integración continua / despliegue continuo
