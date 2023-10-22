@@ -25,8 +25,21 @@
     * Estrategia de versionamiento
       > Usamos [Semantic Versioning](https://semver.org) simplificando de la siguiente manera: La versión MAJOR cuando realices cambios en la API que sean incompatibles. La versión MINOR cuando agregues funcionalidad de manera compatible hacia atrás. La versión PATCH cuando realices correcciones de errores compatibles hacia atrás.
   * Ejecución de pruebas
-    > Jest 
-    <img width="894" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/5196b7e9-ff84-4631-94da-2ae089319d6c">
+    > Jest Authorizer
+![PHOTO-2023-10-22-13-25-02](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/19c24c5c-92af-47ff-a879-edc43e4895bf)
+
+    > Jest Candidate
+![PHOTO-2023-10-22-13-25-02 2](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/4d266c11-824b-439b-81d3-228b262931b1)
+
+    > Jest Company
+![PHOTO-2023-10-22-13-25-02 3](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/844e428f-83c4-415c-9703-1431b8eaef12)
+
+    > Jest Project
+![PHOTO-2023-10-22-13-25-03](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/3bb44d28-a2c9-4206-9a0e-63d7b615a9cc)
+
+    > Jest Web
+![PHOTO-2023-10-22-13-25-03 2](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/faa3ffdc-5270-4663-92de-581c2985404d)
+
 
     > Cypress
     <img width="1840" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/b12b745d-9137-42c3-8afb-abaade56a696">
