@@ -49,7 +49,7 @@
 * Configuración del ambiente de trabajo DevOps
   * Parametrización de integración continua / despliegue continuo
     * [CI/CD Pipeline YAML](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/blob/develop/.github/workflows/ci.yml)
-    * [Actions Run](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/actions/runs/6528077115)
+    * [Actions Run](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/actions/runs/6605498472)
   * [Sprint Backlog y asignación por integrante](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?selectedIssue=ABC-46)
   * Commits / Pull Request
     * [Commits](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/commits/develop)
