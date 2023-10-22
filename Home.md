@@ -83,6 +83,7 @@
   * Retrospectiva
 
 * [Historias de Usuario Detalladas Sprint 2](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
+
 Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
