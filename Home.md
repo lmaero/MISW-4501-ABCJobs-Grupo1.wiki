@@ -80,7 +80,13 @@
 
   * Codecoverage chart
 
+<img width="359" alt="Captura de pantalla 2023-10-22 a la(s) 1 20 32 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/b1b824f6-313b-4d87-a0f6-24826fa400ec">
+
+
   * Retrospectiva
+
+<img width="803" alt="Captura de pantalla 2023-10-22 a la(s) 1 05 51 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/6483a4ad-d3cf-41cb-812d-4c22547876e9">
+
 
 * [Historias de Usuario Detalladas Sprint 2](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
 
