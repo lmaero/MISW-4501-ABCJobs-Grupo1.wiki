@@ -42,7 +42,7 @@
    <img width="732" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/8700c63a-e834-4936-8fa7-15fe34164251">
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
-* [Video con evidencias](https://uniandes.voicethread.com/share/24925101/)
+* [Video con evidencias](https://uniandes.voicethread.com/myvoice/thread/25146484)
 
 ## Semana 2
 
