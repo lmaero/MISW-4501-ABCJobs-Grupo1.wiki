@@ -120,16 +120,16 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
   * Commits / Pull Request
     * [Commits](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/commits/develop)
     * [Pull Requests](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/pulls?q=is%3Apr+is%3Aclosed)
-  * [Flujo de trabajo y estrategia de versionamiento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/releases/tag/v0.2.0)
+  * [Flujo de trabajo y estrategia de versionamiento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/releases/tag/)
     * [Flujo de trabajo](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Flujo-de-Trabajo)
     * Estrategia de versionamiento
       > Usamos [Semantic Versioning](https://semver.org) simplificando de la siguiente manera: La versión MAJOR cuando realices cambios en la API que sean incompatibles. La versión MINOR cuando agregues funcionalidad de manera compatible hacia atrás. La versión PATCH cuando realices correcciones de errores compatibles hacia atrás.
   * Ejecución de pruebas
     > Jest 
-    <img width="894" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/5196b7e9-ff84-4631-94da-2ae089319d6c">
+![PHOTO-2023-10-29-18-04-04](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/1849bae1-b2bf-42bb-ac9c-c01067f7b9ec)
 
     > Cypress
-    <img width="1840" alt="image" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/60992168/b12b745d-9137-42c3-8afb-abaade56a696">
+![PHOTO-2023-10-29-18-06-52](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/6e9d2e47-9633-4230-bdbe-f1451b8bf51f)
 
 * Evidencias de avance semanal
   * Burn-down chart
