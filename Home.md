@@ -142,7 +142,7 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 <img width="522" alt="Captura de pantalla 2023-10-29 a la(s) 5 50 47 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/7ddde5c2-274b-4803-a2de-3b002fb16e8d">
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
-* [Video con evidencias]()
+* [Video con evidencias](https://uniandes.voicethread.com/myvoice/thread/25191945)
 
 # Proyecto Final I
 ## Semana 1
