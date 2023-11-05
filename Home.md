@@ -185,7 +185,9 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
 * Evidencias de avance semanal
   * Burn-down chart
-<img width="1268" alt="Captura de pantalla 2023-10-22 a la(s) 10 58 38 a  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/06184ab3-ae7d-452c-b271-2ea2411035a2">
+
+<img width="1047" alt="Captura de pantalla 2023-11-05 a la(s) 3 00 46 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/c6d4cd37-a195-4860-8ca1-2e2b4252b649">
+
 
   * Velocity chart
 
@@ -203,7 +205,8 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
   * Codecoverage chart
 
-<img width="553" alt="Captura de pantalla 2023-10-22 a la(s) 1 24 53 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/cd76b91c-4da1-4428-a052-7f3ebbafe734">
+<img width="550" alt="Captura de pantalla 2023-11-05 a la(s) 3 01 15 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/211d023e-9ea1-469b-87e1-85b96ec255bf">
+
 
 
   * Retrospectiva
