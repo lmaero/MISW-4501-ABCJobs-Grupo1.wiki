@@ -144,23 +144,6 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
 * [Video con evidencias](https://uniandes.voicethread.com/myvoice/thread/25191945)
 
-# Proyecto Final I
-## Semana 1
-1. [Épicas y features asociados al proyecto (Jira Backlog)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
-2. [Acta de constitución (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12330354/Acta.de.constitucion.ABC.pdf)
-3. [Board del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
-4. [Showcase (VoiceThread video)](https://uniandes.voicethread.com/myvoice/thread/23319215)
-
-## Semana 2
-1. [Documento del alcance (EDT - PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389258/EDT.Proyecto1.MISW.Equipo.1.pdf)
-2. Hoja de trabajo e Historias
-   1. [Hoja de trabajo con objetivos, restricciones y requisitos de calidad](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Semana-2-%E2%80%90-Objetivos-Restricciones)
-   2. [Épicas e historias de usuario en la plataforma escogida (DevOps, Jira)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
-3. [Documento de estrategia de pruebas (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389318/EstrategiaPruebas-Proyecto1.pdf)
-4. [Visión de arquitectura (PDF)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/files/12389964/Documento.-.Vision.de.Arquitectura.pdf)
-5. [Board del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
-6. [Showcase (VoiceThread video)](https://uniandes.voicethread.com/myvoice/thread/23362338)
-
 ## Semana 4
 
 * Configuración del ambiente de trabajo DevOps
@@ -219,6 +202,7 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
 * [Video con evidencias]()
+
 
 # Proyecto Final I
 ## Semana 1
