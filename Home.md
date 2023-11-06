@@ -201,7 +201,7 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
-* [Video con evidencias]()
+* [Video con evidencias](https://uniandes.voicethread.com/share/25336803/)
 
 
 # Proyecto Final I
