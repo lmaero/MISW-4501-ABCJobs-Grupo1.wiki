@@ -203,6 +203,39 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
 * [Video con evidencias](https://uniandes.voicethread.com/share/25336803/)
 
+## Semana 5
+
+* Configuración del ambiente de trabajo DevOps
+  * Parametrización de integración continua / despliegue continuo
+    * [CI/CD Pipeline YAML](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/blob/develop/.github/workflows/ci.yml)
+    * [Actions Run](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/actions)
+  * [Sprint Backlog y asignación por integrante](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?selectedIssue=ABC-46)
+  * Commits / Pull Request
+    * [Commits](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/commits/develop)
+    * [Pull Requests](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/pulls?q=is%3Apr+is%3Aclosed)
+  * [Flujo de trabajo y estrategia de versionamiento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/releases)
+    * [Flujo de trabajo](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Flujo-de-Trabajo)
+    * Estrategia de versionamiento
+      > Usamos [Semantic Versioning](https://semver.org) simplificando de la siguiente manera: La versión MAJOR cuando realices cambios en la API que sean incompatibles. La versión MINOR cuando agregues funcionalidad de manera compatible hacia atrás. La versión PATCH cuando realices correcciones de errores compatibles hacia atrás.
+  * Ejecución de pruebas
+    > Jest 
+![PHOTO-2023-10-29-18-04-04](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/1849bae1-b2bf-42bb-ac9c-c01067f7b9ec)
+
+    > Cypress
+![PHOTO-2023-10-29-18-06-52](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/6e9d2e47-9633-4230-bdbe-f1451b8bf51f)
+
+* Evidencias de avance semanal
+  * Burn-down chart
+<img width="1308" alt="Captura de pantalla 2023-10-29 a la(s) 5 52 36 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/51316fc4-fc3a-44c7-b47e-445e9f8ff635">
+
+  * Velocity chart
+<img width="529" alt="Captura de pantalla 2023-10-29 a la(s) 5 48 49 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/f96bbcff-6345-4257-b217-a77115729423">
+
+  * Value chart
+<img width="522" alt="Captura de pantalla 2023-10-29 a la(s) 5 50 47 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/7ddde5c2-274b-4803-a2de-3b002fb16e8d">
+
+* [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
+* [Video con evidencias](https://uniandes.voicethread.com/myvoice/thread/25191945)
 
 # Proyecto Final I
 ## Semana 1
