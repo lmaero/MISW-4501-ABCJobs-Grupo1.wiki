@@ -161,7 +161,7 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
   * Ejecución de pruebas
     > Jest 
-![PHOTO-2023-10-29-18-04-04](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/1849bae1-b2bf-42bb-ac9c-c01067f7b9ec)
+![WhatsApp Image 2023-11-12 at 8 22 03 PM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/030363cd-9868-42e8-8297-e52123925400)
 
     > Cypress
 ![PHOTO-2023-10-29-18-06-52](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/6e9d2e47-9633-4230-bdbe-f1451b8bf51f)
@@ -219,7 +219,7 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
       > Usamos [Semantic Versioning](https://semver.org) simplificando de la siguiente manera: La versión MAJOR cuando realices cambios en la API que sean incompatibles. La versión MINOR cuando agregues funcionalidad de manera compatible hacia atrás. La versión PATCH cuando realices correcciones de errores compatibles hacia atrás.
   * Ejecución de pruebas
     > Jest 
-![PHOTO-2023-10-29-18-04-04](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/1849bae1-b2bf-42bb-ac9c-c01067f7b9ec)
+![WhatsApp Image 2023-11-12 at 8 22 03 PM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/ed059e48-b87d-436a-8ad7-8aceedae001d)
 
     > Cypress
 ![PHOTO-2023-10-29-18-06-52](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/6e9d2e47-9633-4230-bdbe-f1451b8bf51f)
