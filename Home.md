@@ -284,7 +284,7 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 4. Plan de trabajo y tablero
    1. [Tablero de seguimiento del proyecto (GitHub Project)](https://github.com/users/lmaero/projects/6)
    2. [Plan de trabajo (Jira Project)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
-5. [Showcase (VoiceThread Video)](https://voicethread.com/share/24218756/)
+5. [Showcase (VoiceThread Video)](https://voicethread.com/share/25388151/)
 
 ## Semana 6
 1. [Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR (GitHub rama develop)](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/tree/develop). Explicación en el video de Voice Thread del punto 5.
