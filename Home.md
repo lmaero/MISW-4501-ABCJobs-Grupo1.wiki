@@ -222,7 +222,7 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 ![WhatsApp Image 2023-11-12 at 8 22 03 PM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/ed059e48-b87d-436a-8ad7-8aceedae001d)
 
     > Cypress
-![PHOTO-2023-10-29-18-06-52](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/6e9d2e47-9633-4230-bdbe-f1451b8bf51f)
+![WhatsApp Image 2023-11-12 at 8 26 05 PM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/8653645c-8e05-4911-8bfa-a7f8290bc6af)
 
 * Evidencias de avance semanal
   * Burn-down chart
