@@ -273,7 +273,7 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
-* [Video con evidencias](https://voicethread.com/share/25388151/)
+* [Video con evidencias](https://voicethread.com/share/25482318/)
 
 # Proyecto Final I
 ## Semana 1
