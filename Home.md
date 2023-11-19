@@ -254,20 +254,22 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
       > Usamos [Semantic Versioning](https://semver.org) simplificando de la siguiente manera: La versión MAJOR cuando realices cambios en la API que sean incompatibles. La versión MINOR cuando agregues funcionalidad de manera compatible hacia atrás. La versión PATCH cuando realices correcciones de errores compatibles hacia atrás.
   * Ejecución de pruebas
     > Jest 
-![WhatsApp Image 2023-11-12 at 8 22 03 PM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/ed059e48-b87d-436a-8ad7-8aceedae001d)
+![WhatsApp Image 2023-11-19 at 5 39 22 PM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/fe168abe-a5e6-4c37-a276-3ff6f6c088c9)
 
     > Cypress
 ![WhatsApp Image 2023-11-12 at 8 26 05 PM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/8653645c-8e05-4911-8bfa-a7f8290bc6af)
 
 * Evidencias de avance semanal
   * Burn-down chart
+<img width="1084" alt="Captura de pantalla 2023-11-19 a la(s) 5 36 06 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/80f7d7c6-cd9d-465a-83af-c2227fd47d03">
 
 
   * Velocity chart
+<img width="531" alt="Captura de pantalla 2023-11-19 a la(s) 5 37 37 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/10c262b4-38c9-424e-ad26-326485a8211a">
 
 
   * Value chart
-
+<img width="522" alt="Captura de pantalla 2023-11-19 a la(s) 5 38 54 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/c6291e95-0d6b-4a93-8241-2811f740cdd6">
 
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
