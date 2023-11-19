@@ -265,11 +265,11 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
 
   * Velocity chart
-<img width="531" alt="Captura de pantalla 2023-11-19 a la(s) 5 37 37 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/10c262b4-38c9-424e-ad26-326485a8211a">
+<img width="528" alt="Captura de pantalla 2023-11-19 a la(s) 5 45 05 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/b88a117d-3353-4a8c-b205-be5f613df870">
 
 
   * Value chart
-<img width="522" alt="Captura de pantalla 2023-11-19 a la(s) 5 38 54 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/c6291e95-0d6b-4a93-8241-2811f740cdd6">
+<img width="524" alt="Captura de pantalla 2023-11-19 a la(s) 5 44 56 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/ffeb4ce6-f026-4346-8939-7698a5ea3d9e">
 
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
