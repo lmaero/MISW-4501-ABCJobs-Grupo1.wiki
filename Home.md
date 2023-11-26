@@ -318,17 +318,66 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
   * Codecoverage chart
 
-<img width="550" alt="Captura de pantalla 2023-11-05 a la(s) 3 01 15 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/211d023e-9ea1-469b-87e1-85b96ec255bf">
-
+<img width="439" alt="Captura de pantalla 2023-11-26 a la(s) 4 26 21 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/61ccaf86-d559-4e9a-9a7d-c7b9cfb2d2b1">
 
 
   * Retrospectiva
-<img width="969" alt="Captura de pantalla 2023-11-05 a la(s) 2 59 39 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/1edc73b9-ecc5-472d-b1b4-1d12c8b4c355">
+<img width="810" alt="Captura de pantalla 2023-11-26 a la(s) 4 15 17 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/1b02699c-f069-496a-bc41-0341d105e52c">
 
 
-* [Historias de Usuario Detalladas Sprint 3](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
+* Documentación del producto final 
 
-Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
+## Documentación Técnica del Software de Gestión de Inventario
+
+## Índice
+1. [Introducción](#introducción)
+2. [Instalación](#instalación)
+3. [Configuración](#configuración)
+4. [Funciones Principales](#funciones-principales)
+5. [Solución de Problemas](#solución-de-problemas)
+6. [FAQ](#faq)
+
+### Introducción
+Descripción general del software y su propósito.
+
+### Instalación
+Pasos detallados para instalar el software.
+
+### Configuración
+Instrucciones para configurar el software después de la instalación.
+
+### Funciones Principales
+Descripción de las características clave del software.
+
+### Solución de Problemas
+Soluciones comunes a problemas conocidos.
+
+### FAQ
+Preguntas frecuentes con sus respuestas.
+
+---
+
+## Manual de Usuario del Software de Gestión de Inventario
+
+## Índice
+1. [Inicio Rápido](#inicio-rápido)
+2. [Gestión de Productos](#gestión-de-productos)
+3. [Reportes](#reportes)
+4. [Preguntas Frecuentes](#preguntas-frecuentes)
+
+### Inicio Rápido
+Guía básica para empezar a usar el software.
+
+### Gestión de Productos
+Cómo agregar, modificar y eliminar productos en el inventario.
+
+### Reportes
+Generación y comprensión de reportes de inventario.
+
+### Preguntas Frecuentes
+Respuestas a preguntas comunes de los usuarios.
+
+
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
 * [Video con evidencias](https://uniandes.voicethread.com/share/25336803/)
