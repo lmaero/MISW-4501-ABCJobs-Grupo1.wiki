@@ -325,9 +325,9 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 <img width="810" alt="Captura de pantalla 2023-11-26 a la(s) 4 15 17 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/1b02699c-f069-496a-bc41-0341d105e52c">
 
 
-## Documentación del producto final 
+### Documentación del producto final 
 
-## Documentación Técnica del Software ABC Jobs
+### Documentación Técnica del Software ABC Jobs
 
 ## Índice
 1. [Introducción](#introducción)
