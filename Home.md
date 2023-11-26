@@ -327,7 +327,7 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
 * Documentación del producto final 
 
-## Documentación Técnica del Software de Gestión de Inventario
+## Documentación Técnica del Software ABC Jobs
 
 ## Índice
 1. [Introducción](#introducción)
@@ -338,44 +338,134 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 6. [FAQ](#faq)
 
 ### Introducción
-Descripción general del software y su propósito.
+El Sistema ABCJobs es una plataforma web y móvil que permite a los usuarios conectar con empresas que están contratando personal para el desarrollo de proyectos o conectar con aspirantes con las capacidades que busca la empresa. En esta plataforma existirán dos roles principales, empresa y aspirante.
+
+Las empresas tendrán la posibilidad de registrarse en la plataforma para buscar aspirantes para sus proyectos. Luego del registro, las empresas podrán crear proyectos dentro de la plataforma para ofertarlos y el sistema se encargará de conectar con posibles aspirantes que cumplan con los requisitos del trabajo a realizar. La misma empresa puede evaluar a los aspirantes a través de Tests orientados a diferentes disciplinas y áreas de estudio, como pruebas técnicas o psicológicas, que ellas mismas pueden crear y modificar. Además, pueden agendar entrevistas con los aspirantes que también serán evaluadas para dar una calificación ponderada, recomendar los mejores candidatos y escoger los seleccionados para ocupar los cargos ofrecidos.
+
+Los aspirantes tendrán la posibilidad de registrarse en la plataforma para buscar trabajo con las empresas registradas acorde a sus conocimientos y capacidades. Estos aspirantes podrán responder los Tests o pruebas realizadas por las empresas, además de poder agendar entrevistas con las mismas dentro de su proceso de selección. Una vez finalizado el proceso de selección, el aspirante será informado de su calificación final y conocer si fue seleccionado o no para el cargo. 
 
 ### Instalación
-Pasos detallados para instalar el software.
+Para web:
+
+1) Ingresar a la página web www.abcjobs.com. No es necesario realizar instalaciones.
+
+Para móvil:
+ 
+1) Descargar desde la Play Store de Android la aplicación ABCJobs. Próximamente estará disponible para iOS.
 
 ### Configuración
-Instrucciones para configurar el software después de la instalación.
+
+Como empresa:
+
+1) Llenar el formulario de registro de empresa en la plataforma con información real.
+2) Crear un proyecto en la plataforma para el cual se va a necesitar el cargo donde se informa el tipo de cargo necesitado y el salario a pagar. 
+3) Realizar la creación de las pruebas para que los aspirantes puedan presentarlas.
+4) Luego de que los candidatos hayan resuelto las pruebas, la empresa podrá decidir si agendar una entrevista como el siguiente paso del proceso de selección.
+5) Luego de realizada la entrevista, la empresa puede calificar el aspirante y decidir si es seleccionado o no para el cargo.
+6) La empresa puede filtrar y ordenar por los puntajes más altos a los aspirantes que están en el proceso de selección.
+
+Como aspirante:
+
+1) Llenar el formulario de registro de aspirante en la plataforma con información real.
+2) La plataforma mostrará las pruebas que los aspirantes pueden responder para ser considerados dentro de un proyecto. 
+3) El aspirante responderá las pruebas necesarias según sus intereses.
+4) El aspirante podrá ver sus resultados en las pruebas.
+5) Si el aspirante es seleccionado para entrevista, el podrá ver la información correspondiente a la misma para poder tomarla de manera virtual.
+6) El aspirante podrá visualizar el resultado final de sus pruebas y sus entrevistas y verificar si fue seleccionado o no para el cargo. 
 
 ### Funciones Principales
-Descripción de las características clave del software.
+* Registro de una persona (portal web y app móvil) 
+* Registro de una empresa(portal web) 
+* Crear un proyecto por parte de una empresa (portal web) 
+* Búsqueda de candidatos por parte de una empresa dados unos criterios técnicos personales (portal web) 
+* Registro de resultado de una prueba técnica a un candidato (portal web y app móvil) 
+* Selección de un candidato y asignación a un equipo de trabajo (portal web y app móvil) 
+* Evaluación de desempeño de un candidato (portal web y app móvil) 
+* Consulta de entrevistas programadas (portal web y app móvil) 
+* Consulta de resultado de entrevistas (portal web y app móvil)
 
 ### Solución de Problemas
-Soluciones comunes a problemas conocidos.
+
+**Problema 1: Problemas de Registro**
+
+Descripción: Los usuarios no pueden completar el proceso de registro.
+Solución: Asegúrese de que todos los campos del formulario estén completos y que la información proporcionada sea válida. Verifique la conexión a internet. Si el problema persiste, contacte con soporte técnico.
+
+**Problema 2: Inicio de Sesión Fallido**
+
+Descripción: Error al intentar iniciar sesión en la plataforma.
+Solución: Verifique que está utilizando el correo electrónico y contraseña correctos. Si olvidó su contraseña, utilice la opción de recuperación de contraseña. Asegúrese de que su cuenta esté verificada.
+
+**Problema 3: Errores al Crear Proyectos o Pruebas**
+
+Descripción: Las empresas encuentran errores al intentar crear proyectos o pruebas.
+Solución: Revise que todos los campos requeridos estén llenos y que los formatos de los archivos adjuntos sean compatibles. Si el error continúa, intente de nuevo más tarde o contacte a soporte.
+
+**Problema 4: No Se Pueden Ver Resultados de Pruebas o Entrevistas**
+
+Descripción: Aspirantes no pueden acceder a los resultados de pruebas o entrevistas.
+Solución: Asegúrese de haber completado todas las etapas requeridas del proceso. Si el problema persiste, puede ser un retraso en la actualización del sistema; espere unas horas antes de volver a intentar.
+
+Cualquier problema con la aplicación puede ser reportado a soporte@abcjobs.com. Acá se hará el seguimiento del caso y se solucionará el problema en la mayor brevedad posible.
 
 ### FAQ
-Preguntas frecuentes con sus respuestas.
 
----
+P1: ¿Cómo puedo registrarme como empresa/aspirante en ABCJobs?
+Respuesta: Visite [www.abcjobs.com](http://www.abcjobs.com/) y seleccione el tipo de usuario, luego, 'Registrarse' y complete el formulario de registro. 
 
-## Manual de Usuario del Software de Gestión de Inventario
+P2: ¿Cómo puedo crear un proyecto como empresa en ABCJobs?
+Respuesta: Una vez registrado y logueado, vaya a la sección 'Proyectos', luego 'Crear proyecto' y complete la información requerida sobre el proyecto y el cargo.
+
+P3: ¿Cómo puedo responder a las pruebas como aspirante?
+Respuesta: Después de registrarse, puede navegar a la sección 'Tests' y seleccionar las pruebas que desea realizar. Siga las instrucciones para completarlas.
+
+P4: ¿Cómo se programan y visualizan las entrevistas?
+Respuesta: Las entrevistas las programa la empresa después de pasar las pruebas. Puede ver los detalles en la sección 'Entrevistas'.
+
+P5: ¿Cómo puedo ver si fui seleccionado para un cargo?
+Respuesta: Después de completar todas las etapas del proceso de selección, podrá ver el resultado en la sección de Entevistas en el botón Ver Resultados.
+
+## Manual de Usuario del Software
 
 ## Índice
 1. [Inicio Rápido](#inicio-rápido)
 2. [Gestión de Productos](#gestión-de-productos)
 3. [Reportes](#reportes)
-4. [Preguntas Frecuentes](#preguntas-frecuentes)
+4. [Soporte y ayuda](#soporte-y-ayuda)
 
 ### Inicio Rápido
-Guía básica para empezar a usar el software.
 
-### Gestión de Productos
-Cómo agregar, modificar y eliminar productos en el inventario.
+*Para Empresas:*
 
-### Reportes
-Generación y comprensión de reportes de inventario.
+*Registrarse:* Visite [www.abcjobs.com](http://www.abcjobs.com/), seleccione 'Registrarse' y complete el formulario de registro para empresas.
+*Crear un Proyecto:* Inmediatamente después del registro, use la opción 'Crear Proyecto' para publicar su primera oferta laboral.
+*Crear unas pruebas:* Inmediatamente después de crear un proyecto, use la opción 'Crear Prueba' para estructurar las pruebas que van a presentar los aspirantes.
 
-### Preguntas Frecuentes
-Respuestas a preguntas comunes de los usuarios.
+
+*Para Aspirantes:*
+
+*Registrarse:* Acceda a [www.abcjobs.com](http://www.abcjobs.com/) o a la app ABCJobs y complete el formulario de registro para aspirantes.
+*Explorar Pruebas:* Navegue por las pruebas disponibles que se ajusten a sus habilidades y experiencia.
+
+
+### Proceso de selección
+
+*Para Empresas:*
+
+*Revisar Aspirantes:* Eche un vistazo rápido a los perfiles de aspirantes que han realizado las pruebas establecidas.
+*Agende una entrevista:* Si los aspirantes han pasado las pruebas anteriores, agende una prueba con ellos para conocerlos mejor.
+*Califique y seleccione:* Luego de finalizada la entrevista, califique al aspirante y decida si fue seleccionado o no.
+
+*Para Aspirantes:*
+
+*Realizar una Prueba:* Seleccione una prueba y complétela correspondiente para mostrar su interés y habilidades.
+*Realizar entrevista:* Navegue por entrevistas luego de presentar la prueba para verificar si fue seleccionado o no para una entrevista.
+*Verifique sus resultados:* Verifique los resultados de su proceso de selección para ver si fue seleccionado. Todas las pruebas requieren el mayor empeño posible. ¡No pierda la oportunidad de ser seleccionado!
+
+
+### Soporte y ayuda
+**FAQ**: Consulte la sección de Preguntas Frecuentes para dudas generales.
+**Soporte Técnico**: En caso de problemas técnicos o consultas, contacte a soporte@abcjobs.com.
 
 
 
