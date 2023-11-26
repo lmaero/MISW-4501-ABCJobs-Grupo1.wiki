@@ -388,42 +388,42 @@ Como aspirante:
 
 **Problema 1: Problemas de Registro**
 
-Descripción: Los usuarios no pueden completar el proceso de registro.
-Solución: Asegúrese de que todos los campos del formulario estén completos y que la información proporcionada sea válida. Verifique la conexión a internet. Si el problema persiste, contacte con soporte técnico.
+* Descripción: Los usuarios no pueden completar el proceso de registro.
+* Solución: Asegúrese de que todos los campos del formulario estén completos y que la información proporcionada sea válida. Verifique la conexión a internet. Si el problema persiste, contacte con soporte técnico.
 
 **Problema 2: Inicio de Sesión Fallido**
 
-Descripción: Error al intentar iniciar sesión en la plataforma.
-Solución: Verifique que está utilizando el correo electrónico y contraseña correctos. Si olvidó su contraseña, utilice la opción de recuperación de contraseña. Asegúrese de que su cuenta esté verificada.
+* Descripción: Error al intentar iniciar sesión en la plataforma.
+* Solución: Verifique que está utilizando el correo electrónico y contraseña correctos. Si olvidó su contraseña, utilice la opción de recuperación de contraseña. Asegúrese de que su cuenta esté verificada.
 
 **Problema 3: Errores al Crear Proyectos o Pruebas**
 
-Descripción: Las empresas encuentran errores al intentar crear proyectos o pruebas.
-Solución: Revise que todos los campos requeridos estén llenos y que los formatos de los archivos adjuntos sean compatibles. Si el error continúa, intente de nuevo más tarde o contacte a soporte.
+* Descripción: Las empresas encuentran errores al intentar crear proyectos o pruebas.
+* Solución: Revise que todos los campos requeridos estén llenos y que los formatos de los archivos adjuntos sean compatibles. Si el error continúa, intente de nuevo más tarde o contacte a soporte.
 
 **Problema 4: No Se Pueden Ver Resultados de Pruebas o Entrevistas**
 
-Descripción: Aspirantes no pueden acceder a los resultados de pruebas o entrevistas.
-Solución: Asegúrese de haber completado todas las etapas requeridas del proceso. Si el problema persiste, puede ser un retraso en la actualización del sistema; espere unas horas antes de volver a intentar.
+* Descripción: Aspirantes no pueden acceder a los resultados de pruebas o entrevistas.
+* Solución: Asegúrese de haber completado todas las etapas requeridas del proceso. Si el problema persiste, puede ser un retraso en la actualización del sistema; espere unas horas antes de volver a intentar.
 
 Cualquier problema con la aplicación puede ser reportado a soporte@abcjobs.com. Acá se hará el seguimiento del caso y se solucionará el problema en la mayor brevedad posible.
 
 ### FAQ
 
-P1: ¿Cómo puedo registrarme como empresa/aspirante en ABCJobs?
-Respuesta: Visite [www.abcjobs.com](http://www.abcjobs.com/) y seleccione el tipo de usuario, luego, 'Registrarse' y complete el formulario de registro. 
+* Pregunta 1: ¿Cómo puedo registrarme como empresa/aspirante en ABCJobs?
+* Respuesta: Visite [www.abcjobs.com](http://www.abcjobs.com/) y seleccione el tipo de usuario, luego, 'Registrarse' y complete el formulario de registro. 
 
-P2: ¿Cómo puedo crear un proyecto como empresa en ABCJobs?
-Respuesta: Una vez registrado y logueado, vaya a la sección 'Proyectos', luego 'Crear proyecto' y complete la información requerida sobre el proyecto y el cargo.
+* Pregunta 2: ¿Cómo puedo crear un proyecto como empresa en ABCJobs?
+* Respuesta: Una vez registrado y logueado, vaya a la sección 'Proyectos', luego 'Crear proyecto' y complete la información requerida sobre el proyecto y el cargo.
 
-P3: ¿Cómo puedo responder a las pruebas como aspirante?
-Respuesta: Después de registrarse, puede navegar a la sección 'Tests' y seleccionar las pruebas que desea realizar. Siga las instrucciones para completarlas.
+* Pregunta 3: ¿Cómo puedo responder a las pruebas como aspirante?
+* Respuesta: Después de registrarse, puede navegar a la sección 'Tests' y seleccionar las pruebas que desea realizar. Siga las instrucciones para completarlas.
 
-P4: ¿Cómo se programan y visualizan las entrevistas?
-Respuesta: Las entrevistas las programa la empresa después de pasar las pruebas. Puede ver los detalles en la sección 'Entrevistas'.
+* Pregunta 4: ¿Cómo se programan y visualizan las entrevistas?
+* Respuesta: Las entrevistas las programa la empresa después de pasar las pruebas. Puede ver los detalles en la sección 'Entrevistas'.
 
-P5: ¿Cómo puedo ver si fui seleccionado para un cargo?
-Respuesta: Después de completar todas las etapas del proceso de selección, podrá ver el resultado en la sección de Entevistas en el botón Ver Resultados.
+* Pregunta 5: ¿Cómo puedo ver si fui seleccionado para un cargo?
+* Respuesta: Después de completar todas las etapas del proceso de selección, podrá ver el resultado en la sección de Entevistas en el botón Ver Resultados.
 
 ## Manual de Usuario del Software
 
@@ -437,34 +437,35 @@ Respuesta: Después de completar todas las etapas del proceso de selección, pod
 
 *Para Empresas:*
 
-*Registrarse:* Visite [www.abcjobs.com](http://www.abcjobs.com/), seleccione 'Registrarse' y complete el formulario de registro para empresas.
-*Crear un Proyecto:* Inmediatamente después del registro, use la opción 'Crear Proyecto' para publicar su primera oferta laboral.
-*Crear unas pruebas:* Inmediatamente después de crear un proyecto, use la opción 'Crear Prueba' para estructurar las pruebas que van a presentar los aspirantes.
+* *Registrarse:* Visite [www.abcjobs.com](http://www.abcjobs.com/), seleccione 'Registrarse' y complete el formulario de registro para empresas.
+* *Crear un Proyecto:* Inmediatamente después del registro, use la opción 'Crear Proyecto' para publicar su primera oferta laboral.
+* *Crear unas pruebas:* Inmediatamente después de crear un proyecto, use la opción 'Crear Prueba' para estructurar las pruebas que van a presentar los aspirantes.
 
 
 *Para Aspirantes:*
 
-*Registrarse:* Acceda a [www.abcjobs.com](http://www.abcjobs.com/) o a la app ABCJobs y complete el formulario de registro para aspirantes.
-*Explorar Pruebas:* Navegue por las pruebas disponibles que se ajusten a sus habilidades y experiencia.
+* *Registrarse:* Acceda a [www.abcjobs.com](http://www.abcjobs.com/) o a la app ABCJobs y complete el formulario de registro para aspirantes.
+* *Explorar Pruebas:* Navegue por las pruebas disponibles que se ajusten a sus habilidades y experiencia.
 
 
 ### Proceso de selección
 
 *Para Empresas:*
 
-*Revisar Aspirantes:* Eche un vistazo rápido a los perfiles de aspirantes que han realizado las pruebas establecidas.
-*Agende una entrevista:* Si los aspirantes han pasado las pruebas anteriores, agende una prueba con ellos para conocerlos mejor.
-*Califique y seleccione:* Luego de finalizada la entrevista, califique al aspirante y decida si fue seleccionado o no.
+* *Revisar Aspirantes:* Eche un vistazo rápido a los perfiles de aspirantes que han realizado las pruebas establecidas.
+* *Agende una entrevista:* Si los aspirantes han pasado las pruebas anteriores, agende una prueba con ellos para conocerlos mejor.
+* *Califique y seleccione:* Luego de finalizada la entrevista, califique al aspirante y decida si fue seleccionado o no.
 
 *Para Aspirantes:*
 
-*Realizar una Prueba:* Seleccione una prueba y complétela correspondiente para mostrar su interés y habilidades.
-*Realizar entrevista:* Navegue por entrevistas luego de presentar la prueba para verificar si fue seleccionado o no para una entrevista.
-*Verifique sus resultados:* Verifique los resultados de su proceso de selección para ver si fue seleccionado. Todas las pruebas requieren el mayor empeño posible. ¡No pierda la oportunidad de ser seleccionado!
+* *Realizar una Prueba:* Seleccione una prueba y complétela correspondiente para mostrar su interés y habilidades.
+* *Realizar entrevista:* Navegue por entrevistas luego de presentar la prueba para verificar si fue seleccionado o no para una entrevista.
+* *Verifique sus resultados:* Verifique los resultados de su proceso de selección para ver si fue seleccionado. Todas las pruebas requieren el mayor empeño posible. ¡No pierda la oportunidad de ser seleccionado!
 
 
 ### Soporte y ayuda
 **FAQ**: Consulte la sección de Preguntas Frecuentes para dudas generales.
+
 **Soporte Técnico**: En caso de problemas técnicos o consultas, contacte a soporte@abcjobs.com.
 
 
