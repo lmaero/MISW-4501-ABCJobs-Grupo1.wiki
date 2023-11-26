@@ -275,6 +275,64 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
 * [Video con evidencias](https://voicethread.com/share/25482318/)
 
+## Semana 7
+
+* Configuración del ambiente de trabajo DevOps
+  * Parametrización de integración continua / despliegue continuo
+    * [CI/CD Pipeline YAML](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/blob/develop/.github/workflows/ci.yml)
+    * [Actions Run](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/actions/runs/6605498472)
+  * [Sprint Backlog y asignación por integrante](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?selectedIssue=ABC-46)
+  * Commits / Pull Request
+    * [Commits](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/commits/develop)
+    * [Pull Requests](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/pulls?q=is%3Apr+is%3Aclosed)
+  * [Flujo de trabajo y estrategia de versionamiento](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/releases)
+    * [Flujo de trabajo](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/wiki/Flujo-de-Trabajo)
+    * Estrategia de versionamiento
+      > Usamos [Semantic Versioning](https://semver.org) simplificando de la siguiente manera: La versión MAJOR cuando realices cambios en la API que sean incompatibles. La versión MINOR cuando agregues funcionalidad de manera compatible hacia atrás. La versión PATCH cuando realices correcciones de errores compatibles hacia atrás.
+
+  * Ejecución de pruebas
+    > Jest 
+![WhatsApp Image 2023-11-12 at 8 22 03 PM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/030363cd-9868-42e8-8297-e52123925400)
+
+    > Cypress
+![PHOTO-2023-10-29-18-06-52](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/6e9d2e47-9633-4230-bdbe-f1451b8bf51f)
+
+* Evidencias de avance semanal
+  * Burn-down chart
+<img width="1073" alt="Captura de pantalla 2023-11-26 a la(s) 4 06 51 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/a234b00b-5e89-443f-9254-19998fe6cd1f">
+
+
+  * Velocity chart
+<img width="531" alt="Captura de pantalla 2023-11-23 a la(s) 11 32 42 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/e7ab2336-06ff-4423-8224-cb27c12a0aec">
+
+
+  * Value chart
+
+<img width="526" alt="Captura de pantalla 2023-11-23 a la(s) 11 32 47 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/f28e2047-6f64-411a-9825-804fe565f33f">
+
+
+  * Release burndown chart
+
+<img width="510" alt="Captura de pantalla 2023-11-23 a la(s) 11 32 52 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/8d5322ca-bbeb-44f3-adb3-9fd74cc28f48">
+
+
+  * Codecoverage chart
+
+<img width="550" alt="Captura de pantalla 2023-11-05 a la(s) 3 01 15 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/211d023e-9ea1-469b-87e1-85b96ec255bf">
+
+
+
+  * Retrospectiva
+<img width="969" alt="Captura de pantalla 2023-11-05 a la(s) 2 59 39 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/1edc73b9-ecc5-472d-b1b4-1d12c8b4c355">
+
+
+* [Historias de Usuario Detalladas Sprint 3](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
+
+Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
+
+* [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
+* [Video con evidencias](https://uniandes.voicethread.com/share/25336803/)
+
 # Proyecto Final I
 ## Semana 1
 1. [Épicas y features asociados al proyecto (Jira Backlog)](https://misw4501-grupo1.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible)
