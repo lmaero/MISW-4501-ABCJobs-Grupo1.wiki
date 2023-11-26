@@ -327,16 +327,17 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
 * **DOCUMENTACIÓN DEL PRODUCTO FINAL**
 
-* **DOCUMENTACIÓN TÉCNICA**
+* _**DOCUMENTACIÓN TÉCNICA**_
 
-* **INTRODUCCIÓN**
+**INTRODUCCIÓN**
+
 El Sistema ABCJobs es una plataforma web y móvil que permite a los usuarios conectar con empresas que están contratando personal para el desarrollo de proyectos o conectar con aspirantes con las capacidades que busca la empresa. En esta plataforma existirán dos roles principales, empresa y aspirante.
 
 Las empresas tendrán la posibilidad de registrarse en la plataforma para buscar aspirantes para sus proyectos. Luego del registro, las empresas podrán crear proyectos dentro de la plataforma para ofertarlos y el sistema se encargará de conectar con posibles aspirantes que cumplan con los requisitos del trabajo a realizar. La misma empresa puede evaluar a los aspirantes a través de Tests orientados a diferentes disciplinas y áreas de estudio, como pruebas técnicas o psicológicas, que ellas mismas pueden crear y modificar. Además, pueden agendar entrevistas con los aspirantes que también serán evaluadas para dar una calificación ponderada, recomendar los mejores candidatos y escoger los seleccionados para ocupar los cargos ofrecidos.
 
 Los aspirantes tendrán la posibilidad de registrarse en la plataforma para buscar trabajo con las empresas registradas acorde a sus conocimientos y capacidades. Estos aspirantes podrán responder los Tests o pruebas realizadas por las empresas, además de poder agendar entrevistas con las mismas dentro de su proceso de selección. Una vez finalizado el proceso de selección, el aspirante será informado de su calificación final y conocer si fue seleccionado o no para el cargo. 
 
-* **INSTALACIÓN**
+**INSTALACIÓN**
 
 Para web:
 
@@ -346,7 +347,8 @@ Para móvil:
  
 1) Descargar desde la Play Store de Android la aplicación ABCJobs. Próximamente estará disponible para iOS.
 
-* **CONFIGURACIÓN**
+
+**CONFIGURACIÓN**
 
 Como empresa:
 
@@ -366,7 +368,8 @@ Como aspirante:
 5) Si el aspirante es seleccionado para entrevista, el podrá ver la información correspondiente a la misma para poder tomarla de manera virtual.
 6) El aspirante podrá visualizar el resultado final de sus pruebas y sus entrevistas y verificar si fue seleccionado o no para el cargo. 
 
-* **FUNCIONES PRINCIPALES**
+
+**FUNCIONES PRINCIPALES**
 
 * Registro de una persona (portal web y app móvil) 
 * Registro de una empresa(portal web) 
@@ -378,7 +381,7 @@ Como aspirante:
 * Consulta de entrevistas programadas (portal web y app móvil) 
 * Consulta de resultado de entrevistas (portal web y app móvil)
 
-* **SOLUCIÓN DE PROBLEMAS**
+**SOLUCIÓN DE PROBLEMAS**
 
 **Problema 1: Problemas de Registro**
 
@@ -402,7 +405,7 @@ Como aspirante:
 
 Cualquier problema con la aplicación puede ser reportado a soporte@abcjobs.com. Acá se hará el seguimiento del caso y se solucionará el problema en la mayor brevedad posible.
 
-* **FAQ**
+**FAQ**
 
 * Pregunta 1: ¿Cómo puedo registrarme como empresa/aspirante en ABCJobs?
 * Respuesta: Visite [www.abcjobs.com](http://www.abcjobs.com/) y seleccione el tipo de usuario, luego, 'Registrarse' y complete el formulario de registro. 
@@ -419,9 +422,9 @@ Cualquier problema con la aplicación puede ser reportado a soporte@abcjobs.com.
 * Pregunta 5: ¿Cómo puedo ver si fui seleccionado para un cargo?
 * Respuesta: Después de completar todas las etapas del proceso de selección, podrá ver el resultado en la sección de Entevistas en el botón Ver Resultados.
 
-* _**MANUAL DE USUARIO PARA EL SOFTWARE**_
+* _**INSTRUCTIVO DE USUARIO PARA EL USO DEL PRODUCTO**_
 
-* **INICIO RÁPIDO**
+**INICIO RÁPIDO**
 
 *Para Empresas:*
 
@@ -436,7 +439,7 @@ Cualquier problema con la aplicación puede ser reportado a soporte@abcjobs.com.
 * *Explorar Pruebas:* Navegue por las pruebas disponibles que se ajusten a sus habilidades y experiencia.
 
 
-* **PROCESO DE SELECCIÓN**
+**PROCESO DE SELECCIÓN**
 
 *Para Empresas:*
 
@@ -451,7 +454,7 @@ Cualquier problema con la aplicación puede ser reportado a soporte@abcjobs.com.
 * *Verifique sus resultados:* Verifique los resultados de su proceso de selección para ver si fue seleccionado. Todas las pruebas requieren el mayor empeño posible. ¡No pierda la oportunidad de ser seleccionado!
 
 
-* **SOPORTE Y AYUDA**
+**SOPORTE Y AYUDA**
 **FAQ**: Consulte la sección de Preguntas Frecuentes para dudas generales.
 
 **Soporte Técnico**: En caso de problemas técnicos o consultas, contacte a soporte@abcjobs.com.
