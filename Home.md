@@ -423,7 +423,7 @@ Cualquier problema con la aplicación puede ser reportado a soporte@misw.com. Ac
 * Pregunta 5: ¿Cómo puedo ver si fui seleccionado para un cargo?
 * Respuesta: Después de completar todas las etapas del proceso de selección, podrá ver el resultado en la sección de Entevistas en el botón Ver Resultados.
 
-Cualquier pregunta con respecto al uso de la aplicación puede ser resuelta en soporte@abcjobs.com. Acá se hará el seguimiento del caso y se dará respuesta en la mayor brevedad posible.
+Cualquier pregunta con respecto al uso de la aplicación puede ser resuelta en soporte@misw.com. Acá se hará el seguimiento del caso y se dará respuesta en la mayor brevedad posible.
 
 
 * _**INSTRUCTIVO DE USUARIO PARA EL USO DEL PRODUCTO**_
