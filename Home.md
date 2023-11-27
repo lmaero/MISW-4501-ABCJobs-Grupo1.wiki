@@ -342,7 +342,7 @@ Los aspirantes tendrán la posibilidad de registrarse en la plataforma para busc
 
 Para web:
 
-1) Ingresar a la página web www.abcjobs.com. No es necesario realizar instalaciones.
+1) Ingresar a la página web [www.misw.rocks](http://www.misw.rocks). No es necesario realizar instalaciones.
 
 Para móvil:
  
@@ -404,12 +404,12 @@ Como aspirante:
 * Descripción: Aspirantes no pueden acceder a los resultados de pruebas o entrevistas.
 * Solución: Asegúrese de haber completado todas las etapas requeridas del proceso. Si el problema persiste, puede ser un retraso en la actualización del sistema; espere unas horas antes de volver a intentar.
 
-Cualquier problema con la aplicación puede ser reportado a soporte@abcjobs.com. Acá se hará el seguimiento del caso y se solucionará el problema en la mayor brevedad posible.
+Cualquier problema con la aplicación puede ser reportado a soporte@misw.com. Acá se hará el seguimiento del caso y se solucionará el problema en la mayor brevedad posible.
 
 **FAQ**
 
 * Pregunta 1: ¿Cómo puedo registrarme como empresa/aspirante en ABCJobs?
-* Respuesta: Visite [www.abcjobs.com](http://www.abcjobs.com/) y seleccione el tipo de usuario, luego, 'Registrarse' y complete el formulario de registro. 
+* Respuesta: Visite [www.misw.rocks](http://www.misw.rocks) y seleccione el tipo de usuario, luego, 'Registrarse' y complete el formulario de registro. 
 
 * Pregunta 2: ¿Cómo puedo crear un proyecto como empresa en ABCJobs?
 * Respuesta: Una vez registrado y logueado, vaya a la sección 'Proyectos', luego 'Crear proyecto' y complete la información requerida sobre el proyecto y el cargo.
@@ -432,14 +432,14 @@ Cualquier pregunta con respecto al uso de la aplicación puede ser resuelta en s
 
 *Para Empresas:*
 
-* *Registrarse:* Visite [www.abcjobs.com](http://www.abcjobs.com/), seleccione 'Registrarse' y complete el formulario de registro para empresas.
+* *Registrarse:* Visite [www.misw.rocks](http://www.misw.rocks), seleccione 'Registrarse' y complete el formulario de registro para empresas.
 * *Crear un Proyecto:* Inmediatamente después del registro, use la opción 'Crear Proyecto' para publicar su primera oferta laboral.
 * *Crear unas pruebas:* Inmediatamente después de crear un proyecto, use la opción 'Crear Prueba' para estructurar las pruebas que van a presentar los aspirantes.
 
 
 *Para Aspirantes:*
 
-* *Registrarse:* Acceda a [www.abcjobs.com](http://www.abcjobs.com/) o a la app ABCJobs y complete el formulario de registro para aspirantes.
+* *Registrarse:* Acceda a [www.misw.rocks](http://www.misw.rocks) o a la app ABCJobs y complete el formulario de registro para aspirantes.
 * *Explorar Pruebas:* Navegue por las pruebas disponibles que se ajusten a sus habilidades y experiencia.
 
 
@@ -462,7 +462,7 @@ Cualquier pregunta con respecto al uso de la aplicación puede ser resuelta en s
 
 **FAQ**: Consulte la sección de Preguntas Frecuentes para dudas generales.
 
-**Soporte Técnico**: En caso de problemas técnicos o consultas, contacte a soporte@abcjobs.com.
+**Soporte Técnico**: En caso de problemas técnicos o consultas, contacte a soporte@misw.com.
 
 
 
