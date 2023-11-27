@@ -467,7 +467,7 @@ Cualquier pregunta con respecto al uso de la aplicación puede ser resuelta en s
 
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
-* [Video con evidencias](https://uniandes.voicethread.com/share/25336803/)
+* [Video con evidencias](https://uniandes.voicethread.com/share/25510625/)
 
 # Proyecto Final I
 ## Semana 1
