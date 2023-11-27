@@ -292,7 +292,8 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
   * Ejecución de pruebas
     > Jest 
-![WhatsApp Image 2023-11-12 at 8 22 03 PM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/030363cd-9868-42e8-8297-e52123925400)
+![WhatsApp Image 2023-11-26 at 9 23 46 PM](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/5f257a99-e56f-4eae-8575-dbd8af8b760d)
+
 
     > Cypress
 ![PHOTO-2023-10-29-18-06-52](https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/6e9d2e47-9633-4230-bdbe-f1451b8bf51f)
@@ -317,8 +318,7 @@ Revisar el detalle de cada HU en cada incidencia del tablero de JIRA.
 
 
   * Codecoverage chart
-
-<img width="439" alt="Captura de pantalla 2023-11-26 a la(s) 4 26 21 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/61ccaf86-d559-4e9a-9a7d-c7b9cfb2d2b1">
+<img width="436" alt="Captura de pantalla 2023-11-26 a la(s) 9 25 11 p  m" src="https://github.com/lmaero/MISW-4501-ABCJobs-Grupo1/assets/26640034/c60da815-7e76-4238-8458-81d72f416a7c">
 
 
   * Retrospectiva
