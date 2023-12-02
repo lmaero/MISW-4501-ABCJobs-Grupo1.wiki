@@ -465,6 +465,9 @@ Cualquier pregunta con respecto al uso de la aplicación puede ser resuelta en s
 **Soporte Técnico**: En caso de problemas técnicos o consultas, contacte a soporte@misw.com.
 
 
+## Semana 8
+
+[Video final](https://voicethread.com/share/25545678/)
 
 * [Tablero del Proyecto](https://github.com/users/lmaero/projects/6)
 * [Video con evidencias](https://uniandes.voicethread.com/share/25510625/)
